@@ -2,7 +2,10 @@ import { useEffect } from "react";
 import { Routes, Route, useNavigate } from "react-router-dom";
 import Projects from "./Projects";
 import Starfield from "./Starfield";
+import EyeTracker from "./EyeTracker";
 import 'simplebar/dist/simplebar.min.css';
+import './timeline_dots.css';
+import './timeline_icons.css';
 
 
 //import './Tile.css';
@@ -75,86 +78,97 @@ function App() {
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}
                 >
-                  <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Experience & Interships</h2>
+                  <h2 className="text-3xl font-bold font-[Lora] mb-10 text-center text-white">Experience & Internships</h2>
 
                   {/* Timeline Container */}
-                  <div className="relative border-l-4 border-white/60" data-simplebar>
+                  <div className="relative ml-0 pl-0 pt-8" data-simplebar>
 
                     {/* Founding Engineer - Nyxion, Global Impact Assessment */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Founding Engineer - Nyxion, Global Impact Assessment</h3>
-                      <p className="italic mb-2 text-sm">Sep 2025 – Present</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Founding Engineer</h3>
+                      <p className="text-base text-white/90 mb-2">Nyxion, Global Impact Assessment</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2025 – Present</p>
                     </div>
 
                     {/* Software Engineering Intern - Amazon */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Software Engineering Intern, Amazon</h3>
-                      <p className="italic mb-2 text-sm">Apr 2025 – Aug 2025</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Software Engineering Intern</h3>
+                      <p className="text-base text-white/90 mb-2">Amazon</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Apr 2025 – Aug 2025</p>
                     </div>
 
                     {/* Software Engineering Intern - Ericsson */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Software Engineering Intern, Ericsson</h3>
-                      <p className="italic mb-2 text-sm">Sep 2024 – Apr 2025</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Software Engineering Intern</h3>
+                      <p className="text-base text-white/90 mb-2">Ericsson</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2024 – Apr 2025</p>
                     </div>
 
                     {/* Undergraduate Research Assistant - Rogers Communications */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Undergraduate Software Development Research Assistant, Rogers Communications, UBC</h3>
-                      <p className="italic mb-2 text-sm">May 2024 – Aug 2024</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Undergraduate Research Assistant</h3>
+                      <p className="text-base text-white/90 mb-2">Rogers Communications, UBC</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">May 2024 – Aug 2024</p>
                     </div>
 
                     {/* President - Artificial Intelligence Club UBC */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">President and Founder, Artificial Intelligence Club UBCO</h3>
-                      <p className="italic mb-2 text-sm">Sep 2023 – Present</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">President and Founder</h3>
+                      <p className="text-base text-white/90 mb-2">Artificial Intelligence Club UBCO</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2023 – Present</p>
                     </div>
 
                     {/* Technical Intern - Xebia */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Technical Intern, Xebia</h3>
-                      <p className="italic mb-2 text-sm">Jun 2022 – Aug 2022</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Technical Intern</h3>
+                      <p className="text-base text-white/90 mb-2">Xebia</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Jun 2022 – Aug 2022</p>
                     </div>
 
                     {/* Software Engineering Team Lead - UNESCO */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Software Engineering Team Lead, UNESCO World Engineering Day</h3>
-                      <p className="italic mb-2 text-sm">Jan 2022 – Feb 2022</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Software Engineering Team Lead</h3>
+                      <p className="text-base text-white/90 mb-2">UNESCO World Engineering Day</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Jan 2022 – Feb 2022</p>
                     </div>
 
                     {/* Fellow - YLAC */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Fellow, Young Leaders for Active Citizenship (YLAC)</h3>
-                      <p className="italic mb-2 text-sm">Oct 2021 – Dec 2021</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Fellow</h3>
+                      <p className="text-base text-white/90 mb-2">Young Leaders for Active Citizenship (YLAC)</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Oct 2021 – Dec 2021</p>
                     </div>
 
                     {/* Web Development Intern - Project Able */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Web Development Intern, Project Able</h3>
-                      <p className="italic mb-2 text-sm">Aug 2021 – Sep 2021</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Web Development Intern</h3>
+                      <p className="text-base text-white/90 mb-2">Project Able</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Aug 2021 – Sep 2021</p>
                     </div>
 
                     {/* Sub-Editor - The Global Times */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Sub-Editor, The Global Times</h3>
-                      <p className="italic mb-2 text-sm">Mar 2020 – Mar 2021</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Sub-Editor</h3>
+                      <p className="text-base text-white/90 mb-2">The Global Times</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Mar 2020 – Mar 2021</p>
                     </div>
 
                     {/* Team Lead - Technovation */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Team Lead, Technovation - Tarang</h3>
-                      <p className="italic mb-2 text-sm">Sep 2019 – May 2020</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Team Lead</h3>
+                      <p className="text-base text-white/90 mb-2">Technovation - Tarang</p>
+                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2019 – May 2020</p>
                     </div>
                   </div>
                 </div>
@@ -187,17 +201,7 @@ function App() {
                     height: "100%", // Ensures the container has a height to center the content
                   }}
                 >
-                  <object
-                    type="image/svg+xml"
-                    data={getAssetPath("shreya_face_shadow.svg")}
-                    className="w-full h-full object-cover"
-                    style={{
-                      filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.2))",
-                      pointerEvents: "none",
-                    }}
-                  >
-                    Your browser does not support SVG.
-                  </object>
+                  <EyeTracker svgPath={getAssetPath("shreya_face_shadow.svg")} />
                 </div>
 
                 {/* Education Section */}
@@ -208,25 +212,25 @@ function App() {
                   
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
-                  <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Education</h2>
+                  <h2 className="text-3xl font-bold font-[Lora] mb-10 text-center text-white">Education</h2>
 
                   {/* Timeline Container */}
-                  <div className="relative border-l-4 border-white/60">
+                  <div className="relative ml-0 pl-0 pt-8">
                     {/* The University of British Columbia */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">The University of British Columbia</h3>
-                      <p className="italic mb-2 text-sm">Bachelor's degree, Computer Science (2021 – 2026)</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">The University of British Columbia</h3>
+                      <p className="text-sm text-teal-400/80 font-semibold mb-2">Bachelor's degree, Computer Science (2021 – 2026)</p>
                       <p className="text-sm">
                         Dean’s Honour List | Activities: Artificial Intelligence Club (President & Founder), UBCO Stratoneers Competition Team, Marine Design Competition Team, Piano Club (Managing Director).
                       </p>
                     </div>
 
                     {/* Amity University (Grade 11-12) */}
-                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
-                      <h3 className="text-xl font-semibold font-[Lora]">Amity International School</h3>
-                      <p className="italic mb-2 text-sm">Grade 12 (2019 – 2021)</p>
+                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
+                      <h3 className="text-lg font-bold font-[Lora] text-teal-300 mb-1">Amity International School</h3>
+                      <p className="text-sm text-teal-400/80 font-semibold mb-2">Grade 12 (2019 – 2021)</p>
                       <p className="text-sm">
                         Co-Founder of Tarang, Editor of The Global Times (Senior Editorial Board), Member of Technovation 2020 and International Press AISN, School Basketball Team, School Badminton Team.
                       </p>
@@ -267,75 +271,75 @@ function App() {
                   
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
-                  <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Featured</h2>
+                  <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center text-white">Featured</h2>
 
                   {/* Timeline Container */}
-                  <div className="relative border-l-4 border-white/60">
+                  <div className="relative ml-0 pl-0 pt-8">
 
                     {/* MediaPlanet Highlights */}
-                    <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white/60"></div>
+                    <div className="mb-8 ml-2 bg-white/5 p-4 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
                       <a
                         href="https://www.innovatingcanada.ca/technology/canadian-innovation-2025/cultivating-tomorrows-talent-why-internships-matter-more-than-ever/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-blue-400 hover:text-blue-300 underline text-sm font-semibold"
+                        className="text-teal-300 hover:text-teal-200 underline text-base font-bold font-[Lora] block mb-2 transition-colors duration-200"
                       >
-                        Shreya Saxena featured on MediaPlanet.
+                        Shreya Saxena featured on MediaPlanet
                       </a>
-                      <p className="italic mb-1 text-xs">MediaPlanet News</p>
-                      <p className="text-xs">
-                        Shreya Saxena featured on MediaPlanet for her insights on the importance of internships in shaping future talent, highlighting her contributions to the field of computer science and innovation.
+                      <p className="text-xs text-purple-400/70 font-semibold mb-2">MediaPlanet News</p>
+                      <p className="text-xs text-white/70 leading-relaxed">
+                        Featured for insights on the importance of internships in shaping future talent, highlighting contributions to computer science and innovation.
                       </p>
                     </div>
 
                     {/* UBC Highlights */}
-                    <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white/60"></div>
+                    <div className="mb-8 ml-2 bg-white/5 p-4 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
                       <a
                         href="https://news.ok.ubc.ca/2025/04/28/how-one-student-connects-ai-innovation-to-wildfire-research/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-blue-400 hover:text-blue-300 underline text-sm font-semibold"
+                        className="text-teal-300 hover:text-teal-200 underline text-base font-bold font-[Lora] block mb-2 transition-colors duration-200"
                       >
-                        Shreya Saxena featured on UBC News.
+                        Shreya Saxena featured on UBC News
                       </a>
-                      <p className="italic mb-1 text-xs">UBC News</p>
-                      <p className="text-xs">
-                        Shreya Saxena featured on UBC News for her innovative work in AI and wildfire research, showcasing her contributions to the field of artificial intelligence.
+                      <p className="text-xs text-teal-400/70 font-semibold mb-2">UBC News</p>
+                      <p className="text-xs text-white/70 leading-relaxed">
+                        Featured for innovative work in AI and wildfire research, showcasing contributions to artificial intelligence.
                       </p>
                     </div>
 
                     {/* Navigating AI Article */}
-                    <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white/60"></div>
+                    <div className="mb-8 ml-2 bg-white/5 p-4 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
                       <a
                         href="https://www.thephoenixnews.com/posts/navigating-ai-ubcos-artificial-intelligence-club"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-blue-400 hover:text-blue-300 underline text-sm font-semibold"
+                        className="text-teal-300 hover:text-teal-200 underline text-base font-bold font-[Lora] block mb-2 transition-colors duration-200"
                       >
                         Shreya Saxena featured in Phoenix News.
                       </a>
-                      <p className="italic mb-1 text-xs">Phoenix News</p>
-                      <p className="text-xs">
+                      <p className="text-xs text-purple-400/70 font-semibold mb-2">Phoenix News</p>
+                      <p className="text-xs text-white/70 leading-relaxed">
                         Read about Shreya's work with the AI Club at UBCO and how it’s fostering innovation in artificial intelligence.
                       </p>
                     </div>
 
                     {/* Instagram Highlights */}
-                    <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
-                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white/60"></div>
+                    <div className="mb-8 ml-2 bg-white/5 p-4 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300">
+                      <div className="timeline-simple-dot"></div>
                       <a
                         href="https://www.instagram.com/p/C8qM4DHPWwF/?img_index=1"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-blue-400 hover:text-blue-300 underline text-sm font-semibold"
+                        className="text-teal-300 hover:text-teal-200 underline text-base font-bold font-[Lora] block mb-2 transition-colors duration-200"
                       >
                         Shreya Saxena featured on Instagram.
                       </a>
-                      <p className="italic mb-1 text-xs">Instagram</p>
-                      <p className="text-xs">
+                      <p className="text-xs text-purple-400/70 font-semibold mb-2">Instagram</p>
+                      <p className="text-xs text-white/70 leading-relaxed">
                         Highlights from Shreya’s journey with the AI Club and her impactful contributions in AI.
                       </p>
                     </div>
