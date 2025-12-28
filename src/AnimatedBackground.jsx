@@ -3,13 +3,13 @@ import { useEffect, useRef } from 'react';
 const AnimatedBackground = () => {
   return (
     <div className="fixed top-0 left-0 w-full h-full overflow-hidden" style={{ zIndex: 0 }}>
-      {/* Animated gradient meshes */}
+      {/* Animated gradient meshes - very subtle */}
       <div className="absolute inset-0">
         {/* Gradient orb 1 */}
         <div
-          className="absolute w-[800px] h-[800px] rounded-full opacity-20 blur-3xl animate-float-slow"
+          className="absolute w-[800px] h-[800px] rounded-full opacity-5 blur-3xl animate-float-slow"
           style={{
-            background: 'radial-gradient(circle, rgba(139, 92, 246, 0.3) 0%, rgba(139, 92, 246, 0) 70%)',
+            background: 'radial-gradient(circle, rgba(139, 92, 246, 0.2) 0%, rgba(139, 92, 246, 0) 70%)',
             top: '-10%',
             left: '-10%',
             animation: 'float-1 20s ease-in-out infinite',
@@ -19,9 +19,9 @@ const AnimatedBackground = () => {
         
         {/* Gradient orb 2 */}
         <div
-          className="absolute w-[600px] h-[600px] rounded-full opacity-20 blur-3xl"
+          className="absolute w-[600px] h-[600px] rounded-full opacity-5 blur-3xl"
           style={{
-            background: 'radial-gradient(circle, rgba(59, 130, 246, 0.3) 0%, rgba(59, 130, 246, 0) 70%)',
+            background: 'radial-gradient(circle, rgba(59, 130, 246, 0.2) 0%, rgba(59, 130, 246, 0) 70%)',
             top: '20%',
             right: '-5%',
             animation: 'float-2 18s ease-in-out infinite',
@@ -31,9 +31,9 @@ const AnimatedBackground = () => {
         
         {/* Gradient orb 3 */}
         <div
-          className="absolute w-[700px] h-[700px] rounded-full opacity-20 blur-3xl"
+          className="absolute w-[700px] h-[700px] rounded-full opacity-5 blur-3xl"
           style={{
-            background: 'radial-gradient(circle, rgba(236, 72, 153, 0.25) 0%, rgba(236, 72, 153, 0) 70%)',
+            background: 'radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, rgba(236, 72, 153, 0) 70%)',
             bottom: '-10%',
             left: '20%',
             animation: 'float-3 22s ease-in-out infinite',

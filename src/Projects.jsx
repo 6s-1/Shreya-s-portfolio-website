@@ -1,6 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
+import Starfield from "./Starfield";
 
 function Projects() {
   const navigate = useNavigate();
@@ -12,15 +13,19 @@ function Projects() {
 
   return (
     <div className="relative min-h-screen w-full">
-      {/* Fixed Background */}
+      {/* Starfield Background */}
+      <Starfield />
+      
+      {/* SVG Background */}
       <div
         className="fixed top-0 left-0 w-full h-full"
-        style={{ zIndex: -1 }}
+        style={{ zIndex: 1, opacity: 0.5 }}
       >
         <object
           type="image/svg+xml"
           data={getAssetPath("bg_project-v1.svg")}
           className="w-full h-full"
+          style={{ pointerEvents: 'none' }}
         />
       </div>
 
@@ -32,8 +37,8 @@ function Projects() {
 </button>
 
       <div
-        className="container mx-auto grid grid-cols-3 grid-rows-8 gap-y-3 gap-x-4 p-4"
-        style={{ gridTemplateColumns: "1fr 1fr 1fr" }}
+        className="container mx-auto grid grid-cols-3 grid-rows-8 gap-y-3 gap-x-4 p-4 relative"
+        style={{ gridTemplateColumns: "1fr 1fr 1fr", zIndex: 10 }}
       >
         {/* Section 1 */}
         <div
@@ -51,10 +56,13 @@ function Projects() {
             shadow-lg 
             mx-8
             font-quantico
+            glass-morphism
           "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* SVG Section */}
@@ -142,10 +150,13 @@ function Projects() {
     overflow-hidden
     shadow-lg 
     mx-8
+    glass-morphism
   "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -246,8 +257,10 @@ function Projects() {
     mx-8
   "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -340,8 +353,10 @@ function Projects() {
     mx-8
   "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -438,8 +453,10 @@ function Projects() {
     mx-8
   "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -531,8 +548,10 @@ function Projects() {
     mx-8
   "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -621,8 +640,10 @@ function Projects() {
     mx-8
   "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -720,8 +741,10 @@ function Projects() {
             font-quantico
           "
           style={{
-            backgroundColor: "rgba(255, 255, 255, 0.1)", // Greyish transparent background
-            boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* SVG Section */}

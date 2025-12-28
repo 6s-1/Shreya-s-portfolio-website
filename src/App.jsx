@@ -1,9 +1,7 @@
 import { useEffect } from "react";
 import { Routes, Route, useNavigate } from "react-router-dom";
 import Projects from "./Projects";
-import InteractiveGrid from "./InteractiveGrid";
-import AnimatedBackground from "./AnimatedBackground";
-import FloatingParticles from "./FloatingParticles";
+import Starfield from "./Starfield";
 import 'simplebar/dist/simplebar.min.css';
 
 
@@ -46,6 +44,9 @@ function App() {
 
   return (
     <>
+      {/* Starfield Background */}
+      <Starfield />
+      
       {/* Define Routes */}
       <Routes>
         {/* Home Page */}
@@ -53,14 +54,8 @@ function App() {
           path="/"
           element={
             <div className="h-screen w-full flex items-center justify-center relative overflow-hidden">
-              {/* Animated Background Layer */}
-              <AnimatedBackground />
-              
-              {/* Interactive Grid Layer */}
-              <InteractiveGrid />
-              
               {/* SVG Background Layer */}
-              <div className="fixed top-0 left-0 w-full h-full" style={{ zIndex: 3, pointerEvents: 'none', opacity: 0.3 }}>
+              <div className="fixed top-0 left-0 w-full h-full" style={{ zIndex: 2, pointerEvents: 'none', opacity: 0.5 }}>
                 <object
                   type="image/svg+xml"
                   data={getAssetPath("bg_main-v1.svg")}
@@ -68,20 +63,16 @@ function App() {
                   style={{ pointerEvents: 'none' }}
                 />
               </div>
-              
-              {/* Floating Particles Layer - Disabled for performance */}
-              {/* <FloatingParticles /> */}
 
               {/* Content Layer */}
               <div className="grid h-full w-full grid-cols-[repeat(10,_1fr)] grid-rows-[repeat(15,_minmax(50px,_auto))] gap-y-5 gap-x-5 p-4 pr-2 pt-14 xl:m-32 lg:m-16 m:m-4 relative" style={{ zIndex: 10 }}>
 
                 {/* Work Experience Section */}
                 <div className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl  p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200  text-white glass-morphism" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.08)",
+                  backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                  border: "1px solid rgba(255, 255, 255, 0.18)",
-                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}
                 >
                   <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Experience & Interships</h2>
@@ -172,11 +163,11 @@ function App() {
                 <div
                   className="flex items-center justify-center col-start-4 col-end-7 row-start-1 row-end-2 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    border: "1px solid rgba(255, 255, 255, 0.18)",
-                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                    
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                     height: "100%", // Ensure the div has height
                   }}
                 >
@@ -188,11 +179,11 @@ function App() {
                 <div
                   className="flex items-center justify-center col-start-4 col-end-7 row-start-2 row-end-6 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    border: "1px solid rgba(255, 255, 255, 0.18)",
-                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                    
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                     height: "100%", // Ensures the container has a height to center the content
                   }}
                 >
@@ -211,11 +202,11 @@ function App() {
 
                 {/* Education Section */}
                 <div className="col-start-4 col-end-7 row-start-6 row-end-11 rounded-xl  p-6 overflow-y-scroll text-white  bounce-on-load transform transition-transform duration-200 custom-scrollbar glass-morphism" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.08)",
+                  backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                  border: "1px solid rgba(255, 255, 255, 0.18)",
-                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                  
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
                   <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Education</h2>
 
@@ -248,11 +239,11 @@ function App() {
                 <div
                   className="col-start-1 col-end-4 row-start-1 row-end-8 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    border: "1px solid rgba(255, 255, 255, 0.18)",
-                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                    
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                   onClick={() => navigate("/projects")} // Programmatically navigate to /projects
                 >
@@ -270,11 +261,11 @@ function App() {
 
                 {/* Featured Section */}
                 <div className="col-start-9 col-end-12 row-start-8 row-end-11 rounded-xl p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200 text-white glass-morphism" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.08)",
+                  backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                  border: "1px solid rgba(255, 255, 255, 0.18)",
-                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                  
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
                   <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Featured</h2>
 
@@ -358,11 +349,11 @@ function App() {
                 <div
                   className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl  flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    border: "1px solid rgba(255, 255, 255, 0.18)",
-                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                    
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                   onClick={() => {
                     console.log("Testing");
@@ -408,11 +399,11 @@ function App() {
                 <div
                   className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    border: "1px solid rgba(255, 255, 255, 0.18)",
-                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                    
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                 >
                   <h2 className="text-xl font-bold mb-4 text-center">Contact Me</h2>

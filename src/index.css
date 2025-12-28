@@ -20,20 +20,10 @@
     @apply relative;
     @apply backdrop-blur-xl;
     @apply bg-opacity-10;
-    @apply border border-white border-opacity-20;
     @apply shadow-2xl;
   }
 
-  .glass-morphism::before {
-    content: '';
-    @apply absolute inset-0;
-    @apply rounded-xl;
-    @apply bg-gradient-to-br from-white/10 to-transparent;
-    @apply pointer-events-none;
-  }
-
   .glass-morphism:hover {
-    @apply border-opacity-30;
     @apply shadow-[0_8px_32px_0_rgba(139,92,246,0.2)];
   }
 }
