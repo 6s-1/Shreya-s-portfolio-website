@@ -1,12 +1,21 @@
 import { useEffect } from "react";
 import { Routes, Route, useNavigate } from "react-router-dom";
 import Projects from "./Projects";
+import InteractiveGrid from "./InteractiveGrid";
+import AnimatedBackground from "./AnimatedBackground";
+import FloatingParticles from "./FloatingParticles";
 import 'simplebar/dist/simplebar.min.css';
 
 
 //import './Tile.css';
 
 function App() {
+  // Helper function to get correct asset path
+  const getAssetPath = (filename) => {
+    const basePath = import.meta.env.DEV ? '/' : '/Shreya-s-portfolio-website/';
+    return `${basePath}${filename}`;
+  };
+
   useEffect(() => {
     // Select all elements with the "bounce-on-load" class
     const components = document.querySelectorAll(".bounce-on-load");
@@ -43,53 +52,57 @@ function App() {
         <Route
           path="/"
           element={
-            <div
-              className="h-screen w-full flex items-center justify-center"
+            <div className="h-screen w-full flex items-center justify-center relative overflow-hidden">
+              {/* Animated Background Layer */}
+              <AnimatedBackground />
+              
+              {/* Interactive Grid Layer */}
+              <InteractiveGrid />
+              
+              {/* SVG Background Layer */}
+              <div className="fixed top-0 left-0 w-full h-full" style={{ zIndex: 3, pointerEvents: 'none', opacity: 0.3 }}>
+                <object
+                  type="image/svg+xml"
+                  data={getAssetPath("bg_main-v1.svg")}
+                  className="w-full h-full"
+                  style={{ pointerEvents: 'none' }}
+                />
+              </div>
+              
+              {/* Floating Particles Layer - Disabled for performance */}
+              {/* <FloatingParticles /> */}
 
-            >
-              <div
-  className="fixed top-0 left-0 w-full h-full"
-  style={{ zIndex: -1 }}
->
-  <object
-    type="image/svg+xml"
-    data="bg_main-v1.svg"
-    className="w-full h-full"
-  />
-</div>
-
-
-              {/* Tile Animation Grid */}
-              {/* <div id="tile-container">
-                {Array.from({ length: 10000 }).map((_, index) => (
-                  <div
-                    key={index}
-                    className="tile"
-                    onMouseOver={handleTileHover}
-                  ></div>
-                ))}
-              </div> */}
-              <div className="grid h-full w-full grid-cols-[repeat(10,_1fr)] grid-rows-[repeat(15,_minmax(50px,_auto))] gap-y-5 gap-x-5 p-4 pr-2 pt-14 xl:m-32 lg:m-16 m:m-4">
+              {/* Content Layer */}
+              <div className="grid h-full w-full grid-cols-[repeat(10,_1fr)] grid-rows-[repeat(15,_minmax(50px,_auto))] gap-y-5 gap-x-5 p-4 pr-2 pt-14 xl:m-32 lg:m-16 m:m-4 relative" style={{ zIndex: 10 }}>
 
                 {/* Work Experience Section */}
-                <div className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl  p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200  text-white" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.1)",
-                  boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
-                  
+                <div className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl  p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200  text-white glass-morphism" style={{
+                  backgroundColor: "rgba(255, 255, 255, 0.08)",
+                  backdropFilter: "blur(20px) saturate(180%)",
+                  WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                  border: "1px solid rgba(255, 255, 255, 0.18)",
+                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}
                 >
                   <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Experience & Interships</h2>
 
                   {/* Timeline Container */}
                   <div className="relative border-l-4 border-white/60" data-simplebar>
-                                    
+
+                    {/* Founding Engineer - Nyxion, Global Impact Assessment */}
+                    <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
+                      <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
+                      <h3 className="text-xl font-semibold font-[Lora]">Founding Engineer - Nyxion, Global Impact Assessment</h3>
+                      <p className="italic mb-2 text-sm">Sep 2025 – Present</p>
+                    </div>
+
                     {/* Software Engineering Intern - Amazon */}
                     <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
                       <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
                       <h3 className="text-xl font-semibold font-[Lora]">Software Engineering Intern, Amazon</h3>
                       <p className="italic mb-2 text-sm">Apr 2025 – Aug 2025</p>
                     </div>
-                  
+
                     {/* Software Engineering Intern - Ericsson */}
                     <div className="mb-8 ml-8 bg-white/10 p-4 rounded-lg shadow-lg relative">
                       <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[10px] border-t-transparent border-b-[10px] border-b-transparent border-r-[10px] border-r-white/60"></div>
@@ -157,10 +170,13 @@ function App() {
 
                 {/* Personal Name Section */}
                 <div
-                  className="flex items-center justify-center col-start-4 col-end-7 row-start-1 row-end-2 rounded-xl text-white bounce-on-load"
+                  className="flex items-center justify-center col-start-4 col-end-7 row-start-1 row-end-2 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.1)",
-                    boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    border: "1px solid rgba(255, 255, 255, 0.18)",
+                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                     height: "100%", // Ensure the div has height
                   }}
                 >
@@ -170,16 +186,19 @@ function App() {
 
                 {/* Personal Face Section */}
                 <div
-                  className="flex items-center justify-center col-start-4 col-end-7 row-start-2 row-end-6 rounded-xl text-white bounce-on-load"
+                  className="flex items-center justify-center col-start-4 col-end-7 row-start-2 row-end-6 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.1)",
-                    boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    border: "1px solid rgba(255, 255, 255, 0.18)",
+                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                     height: "100%", // Ensures the container has a height to center the content
                   }}
                 >
                   <object
                     type="image/svg+xml"
-                    data="shreya_face_shadow.svg"
+                    data={getAssetPath("shreya_face_shadow.svg")}
                     className="w-full h-full object-cover"
                     style={{
                       filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.2))",
@@ -191,9 +210,12 @@ function App() {
                 </div>
 
                 {/* Education Section */}
-                <div className="col-start-4 col-end-7 row-start-6 row-end-11 rounded-xl  p-6 overflow-y-scroll text-white  bounce-on-load transform transition-transform duration-200 custom-scrollbar" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.1)",
-                  boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                <div className="col-start-4 col-end-7 row-start-6 row-end-11 rounded-xl  p-6 overflow-y-scroll text-white  bounce-on-load transform transition-transform duration-200 custom-scrollbar glass-morphism" style={{
+                  backgroundColor: "rgba(255, 255, 255, 0.08)",
+                  backdropFilter: "blur(20px) saturate(180%)",
+                  WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                  border: "1px solid rgba(255, 255, 255, 0.18)",
+                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
                   <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Education</h2>
 
@@ -224,16 +246,19 @@ function App() {
 
                 {/* Project Section */}
                 <div
-                  className="col-start-1 col-end-4 row-start-1 row-end-8 rounded-xl flex items-center justify-center bounce-on-load transform transition-transform duration-200 active:scale-95 hover:scale-105 cursor-pointer relative"
+                  className="col-start-1 col-end-4 row-start-1 row-end-8 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.1)",
-                    boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    border: "1px solid rgba(255, 255, 255, 0.18)",
+                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                   onClick={() => navigate("/projects")} // Programmatically navigate to /projects
                 >
                   <object
                     type="image/svg+xml"
-                    data="project_button.svg"
+                    data={getAssetPath("project_button.svg")}
                     className="w-full h-full object-cover"
                     style={{ pointerEvents: "none" }}
                   >
@@ -244,17 +269,20 @@ function App() {
 
 
                 {/* Featured Section */}
-                <div className="col-start-9 col-end-12 row-start-8 row-end-11 rounded-xl p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200 text-white" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.1)",
-                  boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                <div className="col-start-9 col-end-12 row-start-8 row-end-11 rounded-xl p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200 text-white glass-morphism" style={{
+                  backgroundColor: "rgba(255, 255, 255, 0.08)",
+                  backdropFilter: "blur(20px) saturate(180%)",
+                  WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                  border: "1px solid rgba(255, 255, 255, 0.18)",
+                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
                   <h2 className="text-2xl font-bold font-[Lora] mb-8 text-center">Featured</h2>
 
                   {/* Timeline Container */}
                   <div className="relative border-l-4 border-white/60">
 
-                  {/* MediaPlanet Highlights */}
-                  <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
+                    {/* MediaPlanet Highlights */}
+                    <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
                       <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white/60"></div>
                       <a
                         href="https://www.innovatingcanada.ca/technology/canadian-innovation-2025/cultivating-tomorrows-talent-why-internships-matter-more-than-ever/"
@@ -270,8 +298,8 @@ function App() {
                       </p>
                     </div>
 
-                  {/* UBC Highlights */}
-                  <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
+                    {/* UBC Highlights */}
+                    <div className="mb-8 ml-8 bg-white/10 p-3 rounded-lg shadow-lg relative">
                       <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white/60"></div>
                       <a
                         href="https://news.ok.ubc.ca/2025/04/28/how-one-student-connects-ai-innovation-to-wildfire-research/"
@@ -323,16 +351,18 @@ function App() {
                   </div>
                 </div>
 
-               
 
 
 
                 {/* Resume Section with SVG Button */}
                 <div
-                  className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl  flex items-center justify-center bounce-on-load transform transition-transform duration-200 active:scale-95 hover:scale-105 cursor-pointer relative"
+                  className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl  flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.1)",
-                    boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    border: "1px solid rgba(255, 255, 255, 0.18)",
+                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                   onClick={() => {
                     console.log("Testing");
@@ -357,7 +387,7 @@ function App() {
                 >
                   <object
                     type="image/svg+xml"
-                    data="resume_button-3.svg"
+                    data={getAssetPath("resume_button-3.svg")}
                     className="w-full h-full object-cover"
                     style={{ pointerEvents: "none" }}
                   >
@@ -374,12 +404,15 @@ function App() {
                   </div>
                 </div>
 
-                 {/* Contact Buttons */}
+                {/* Contact Buttons */}
                 <div
-                  className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between"
+                  className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism"
                   style={{
-                    backgroundColor: "rgba(255, 255, 255, 0.1)",
-                    boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)",
+                    backgroundColor: "rgba(255, 255, 255, 0.08)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    border: "1px solid rgba(255, 255, 255, 0.18)",
+                    boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                 >
                   <h2 className="text-xl font-bold mb-4 text-center">Contact Me</h2>
@@ -389,14 +422,14 @@ function App() {
                   <div className="flex justify-around items-center gap-4 mt-auto">
                     {/* GitHub Button */}
                     <div
-                      className="w-12 h-12 cursor-pointer relative"
+                      className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
                       onClick={() => {
                         window.open("https://github.com/6s-1", "_blank", "noopener noreferrer");
                       }}
                     >
                       <object
                         type="image/svg+xml"
-                        data="GitHub_button.svg"
+                        data={getAssetPath("GitHub_button.svg")}
                         className="w-full h-full object-cover"
                         style={{ pointerEvents: "none" }}
                       >
@@ -406,7 +439,7 @@ function App() {
 
                     {/* Gmail Button */}
                     <div
-                      className="w-12 h-12 cursor-pointer relative"
+                      className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
                       onClick={() => {
                         window.open(
                           "https://mail.google.com/mail/?view=cm&fs=1&to=shreya.saxena@gmail.com&su=Hello&body=I%20wanted%20to%20get%20in%20touch!",
@@ -428,7 +461,7 @@ function App() {
 
                     {/* LinkedIn Button */}
                     <div
-                      className="w-12 h-12 cursor-pointer relative"
+                      className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
                       onClick={() => {
                         window.open(
                           "https://www.linkedin.com/in/shreya--saxena/",
@@ -463,4 +496,5 @@ function App() {
     </>
   );
 }
+
 export default App;

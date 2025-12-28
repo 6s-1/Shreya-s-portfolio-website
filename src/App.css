@@ -1,8 +1,8 @@
 /* Root and Layout */
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
   text-align: center;
 }
 
@@ -45,6 +45,13 @@
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(139, 92, 246, 0.3);
+  border-color: rgba(139, 92, 246, 0.4);
 }
 
 /* Read-the-docs Styling */
@@ -59,19 +66,68 @@ div svg {
   object-fit: cover;
 }
 
+/* Custom Scrollbar Styles */
 .simplebar-scrollbar:before {
-  background: rgba(240, 18, 18, 0.3); /* Scrollbar thumb */
+  background: rgba(139, 92, 246, 0.6); /* Purple scrollbar thumb */
+  border-radius: 10px;
 }
 
 .simplebar-track {
-  background: rgba(99, 21, 21, 0.1); /* Scrollbar track */
+  background: rgba(255, 255, 255, 0.05); /* Scrollbar track */
 }
 
 .custom-scrollbar {
-  height: 300px; /* Define the scrollable area's height */
+  height: 300px;
 }
 
+/* Custom scrollbar for webkit browsers */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
 
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.6);
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.8);
+}
+
+/* Timeline Items Enhancement */
+.relative.border-l-4 > div {
+  transition: all 0.3s ease;
+}
+
+.relative.border-l-4 > div:hover {
+  background: rgba(255, 255, 255, 0.13) !important;
+  filter: brightness(1.1);
+}
+
+/* Bounce Animation */
+@keyframes scale-bounce {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-scale-bounce {
+  animation: scale-bounce 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
 
 /* Footer Styles */
 .footer {
@@ -98,6 +154,7 @@ div svg {
 
 .footer .contact-button {
   display: flex;
+}
   align-items: center;
   background-color: black;
   color: white;
