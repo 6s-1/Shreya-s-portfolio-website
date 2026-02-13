@@ -73,8 +73,9 @@ This project is configured with **GitHub Actions** for automated deployment.
 ```
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+Copyright (c) 2026 Shreya Saxena. All rights reserved.
 
 ---
 
 Feel free to explore the portfolio and get in touch if you'd like to collaborate!
+
