@@ -355,10 +355,10 @@ function App() {
                   }}
                   onClick={(e) => {
                     console.log("Testing");
-                    const resumePath = "Shreya_Saxena_Resume.pdf";
+                    const resumePath = getAssetPath("Shreya_Saxena_Resume.pdf");
                     const anchor = document.createElement("a");
                     anchor.href = resumePath;
-                    anchor.download = "Shreya_Saxena_Resume.pdf";
+                    anchor.download = "Shreya Saxena Resume.pdf";
                     console.log(anchor);
                     document.body.appendChild(anchor);
                     anchor.click();
