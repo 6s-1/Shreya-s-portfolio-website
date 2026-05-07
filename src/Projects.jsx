@@ -1,11 +1,7 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
-import { ArrowLeft } from "lucide-react";
 import Starfield from "./Starfield";
 
 function Projects() {
-  const navigate = useNavigate();
-  
   const getAssetPath = (filename) => {
     const basePath = import.meta.env.DEV ? '/' : '/Shreya-s-portfolio-website/';
     return `${basePath}${filename}`;
@@ -29,15 +25,16 @@ function Projects() {
         />
       </div>
 
-      <button
-  onClick={() => navigate("/")}
-  className="fixed bottom-6 left-6 bg-gray-800 hover:bg-gray-700 text-white w-12 h-12 flex items-center justify-center rounded-full shadow-lg transition-all duration-300 hover:scale-110 z-50"
->
-  <ArrowLeft size={24} />
-</button>
+      <div className="relative z-10 mx-auto max-w-7xl px-4 pt-6 pb-2 md:pt-8 md:pb-3 lg:pt-10 lg:pb-4">
+        <div className="mb-3 text-left md:text-center">
+          <h1 className="font-[Lora] text-4xl font-bold text-white md:text-5xl lg:text-6xl">Projects</h1>
+          <p className="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
+          </p>
+        </div>
+      </div>
 
       <div
-        className="container mx-auto grid grid-cols-3 grid-rows-8 gap-y-3 gap-x-4 p-4 relative"
+        className="container mx-auto grid grid-cols-3 grid-rows-8 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
         style={{ gridTemplateColumns: "1fr 1fr 1fr", zIndex: 10 }}
       >
         {/* Section 1 */}
@@ -67,10 +64,10 @@ function Projects() {
         >
           {/* SVG Section */}
           <div className="relative">
-            <object
+              <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
-              className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+              className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -165,7 +162,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("pantry_sidekick.svg")}
-                className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -260,7 +257,7 @@ function Projects() {
             backgroundColor: "rgba(255, 255, 255, 0.04)",
             backdropFilter: "blur(20px) saturate(180%)",
             WebkitBackdropFilter: "blur(20px) saturate(180%)",
-            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+            boxShadow: "0 5px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
           {/* Container for SVG and Code Button */}
@@ -269,7 +266,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aid_finder.svg")}
-                className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -365,7 +362,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("gandhian.svg")}
-                className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -465,7 +462,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aircraft.svg")}
-                className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -560,7 +557,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("carbon.svg")}
-                className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -625,6 +622,7 @@ function Projects() {
 
 
         <div
+          id="wildfire-research"
           className="
     col-span-3 
     row-start-7 
@@ -652,7 +650,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("wildfire.svg")}
-                className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -752,7 +750,7 @@ function Projects() {
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
-              className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-xl"
+              className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
