@@ -55,3 +55,13 @@
     @apply shadow-[0_8px_32px_0_rgba(139,92,246,0.2)];
   }
 }
+
+/* Compact section heading used across homepage and content pages */
+.section-heading-compact {
+  @apply text-sm uppercase tracking-[0.35em] text-teal-300/80 mb-3 text-center;
+}
+
+/* Small title text variant for inside-cards (bumped size) */
+.section-title-small {
+  @apply text-2xl font-bold font-[Lora] mb-1 leading-tight;
+}
