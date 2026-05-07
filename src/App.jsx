@@ -344,33 +344,39 @@ function App() {
 
 
                 {/* Resume Section with SVG Button */}
-                <div
-                  className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl  flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
+                <button
+                  type="button"
+                  className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
-                  onClick={(e) => {
-                    console.log("Testing");
-                    const resumePath = getAssetPath("Shreya_Saxena_Resume.pdf");
-                    const anchor = document.createElement("a");
-                    anchor.href = resumePath;
-                    anchor.download = "Shreya Saxena Resume.pdf";
-                    console.log(anchor);
-                    document.body.appendChild(anchor);
-                    anchor.click();
-                    document.body.removeChild(anchor);
+                  aria-label="Download Shreya Saxena resume"
+                  onClick={async () => {
+                    try {
+                      const response = await fetch(getAssetPath("resume.pdf"));
+                      if (!response.ok) {
+                        throw new Error(`Failed to fetch resume: ${response.status}`);
+                      }
 
-                    // Show the download bar
-                    const downloadBar = document.getElementById("download-bar");
-                    if (downloadBar) {
-                      downloadBar.style.display = "block";
-                      setTimeout(() => {
-                        downloadBar.style.display = "none"; // Hide after 3 seconds
-                      }, 3000);
+                      const resumeBlob = await response.blob();
+                      const resumeUrl = URL.createObjectURL(resumeBlob);
+                      const anchor = document.createElement("a");
+                      anchor.href = resumeUrl;
+                      anchor.download = "Shreya Saxena Resume.pdf";
+                      document.body.appendChild(anchor);
+                      anchor.click();
+                      document.body.removeChild(anchor);
+                    } catch (error) {
+                      console.error("Resume download failed", error);
+                      const fallbackAnchor = document.createElement("a");
+                      fallbackAnchor.href = getAssetPath("resume.pdf");
+                      fallbackAnchor.download = "Shreya Saxena Resume.pdf";
+                      document.body.appendChild(fallbackAnchor);
+                      fallbackAnchor.click();
+                      document.body.removeChild(fallbackAnchor);
                     }
                   }}
                 >
@@ -391,7 +397,7 @@ function App() {
                   >
                     Downloading Shreya Saxena's Resume...
                   </div>
-                </div>
+                </button>
 
                 {/* Contact Buttons */}
                 <div
