@@ -446,8 +446,16 @@ function App() {
                     {/* Gmail Button */}
                     <div
                       className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
-                      onClick={(e) => {
+                      onClick={async (e) => {
                         e.stopPropagation();
+                        const emailAddress = "shreya.saxena@gmail.com";
+
+                        try {
+                          await navigator.clipboard.writeText(emailAddress);
+                        } catch {
+                          // Ignore clipboard failures and continue to Gmail compose.
+                        }
+
                         window.open(
                           "https://mail.google.com/mail/?view=cm&fs=1&to=shreya.saxena@gmail.com&su=Hello&body=I%20wanted%20to%20get%20in%20touch!",
                           "_blank"
