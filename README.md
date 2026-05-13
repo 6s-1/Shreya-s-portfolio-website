@@ -59,6 +59,18 @@ The production-ready files will be generated in the `dist` folder.
 
 ### Deploying
 This project is configured with **GitHub Actions** for automated deployment.
+
+### Contact Form
+The contact form uses a hosted form endpoint so the site can stay on GitHub Pages.
+
+1. Create a form with a service like Formspree.
+2. Add a local `.env` file with:
+   ```bash
+   VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
+   ```
+3. Restart the dev server after adding the env file.
+
+You can keep a copy of the variable name in `.env.example` and leave the real endpoint out of git.
 ## Folder Structure
 ```
 .

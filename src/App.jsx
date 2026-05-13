@@ -401,7 +401,7 @@ function App() {
 
                 {/* Contact Buttons */}
                 <div
-                  className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism"
+                  className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -409,11 +409,16 @@ function App() {
                     
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
+                  onClick={() => {
+                    const grid = document.getElementById('home-grid');
+                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
+                    setOverlay({ page: 'contact', rect });
+                  }}
                 >
                   <div className="flex h-full flex-col justify-between">
-                    <div className="relative flex items-start justify-center gap-3">
+                    <div className="relative flex items-start justify-center">
                       <h2 className="text-xl font-bold font-[Lora] text-center text-white">Contact Me</h2>
-                      <span className="text-sm text-teal-300">→</span>
+                      <span className="absolute right-0 top-0 text-sm text-teal-300">→</span>
                     </div>
                   </div>
 
@@ -423,7 +428,8 @@ function App() {
                     {/* GitHub Button */}
                     <div
                       className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
-                      onClick={() => {
+                        onClick={(e) => {
+                          e.stopPropagation();
                             window.open("https://github.com/6s-1", "_blank", "noopener noreferrer");
                           }}
                     >
@@ -440,7 +446,8 @@ function App() {
                     {/* Gmail Button */}
                     <div
                       className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
-                      onClick={() => {
+                      onClick={(e) => {
+                        e.stopPropagation();
                         window.open(
                           "https://mail.google.com/mail/?view=cm&fs=1&to=shreya.saxena@gmail.com&su=Hello&body=I%20wanted%20to%20get%20in%20touch!",
                           "_blank"
@@ -462,7 +469,8 @@ function App() {
                     {/* LinkedIn Button */}
                     <div
                       className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
-                      onClick={() => {
+                      onClick={(e) => {
+                        e.stopPropagation();
                         window.open(
                           "https://www.linkedin.com/in/shreya--saxena/",
                           "_blank",
