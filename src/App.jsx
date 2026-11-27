@@ -331,9 +331,9 @@ function App() {
                   setOverlay({ page: 'featured', rect });
                 }}
                 >
-                  <h2 className="text-2xl font-bold font-[Lora] text-center text-white">Featured</h2>
+                  <h2 className="text-2xl font-bold font-[Lora] text-center text-white">Awards &amp; Features</h2>
                   <div className="absolute bottom-1 left-4 right-4">
-                      <p className="text-sm leading-relaxed text-teal-300/85">Articles, interviews, and public highlights</p>
+                      <p className="text-sm leading-relaxed text-teal-300/85">Recognition, articles, and public highlights</p>
                       <div className="mt-1 flex justify-end">
                         <span className="text-sm text-teal-300">→</span>
                       </div>
