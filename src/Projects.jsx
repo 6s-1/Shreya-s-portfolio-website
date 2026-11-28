@@ -904,7 +904,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "14rem",
+                  width: "15rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -1023,7 +1023,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "12rem",
+                  width: "13rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -1127,7 +1127,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "14rem",
+                  width: "16rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
