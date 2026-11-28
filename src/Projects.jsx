@@ -34,7 +34,7 @@ function Projects() {
       </div>
 
       <div
-        className="container relative mx-auto grid grid-cols-1 gap-4 px-4 pb-4 pt-1 md:grid-cols-3 md:grid-rows-11"
+        className="container mx-auto grid grid-cols-3 grid-rows-11 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
         style={{ zIndex: 10 }}
       >
         {/* Section 1 */}
@@ -45,14 +45,13 @@ function Projects() {
             rounded-xl 
             p-4 
             flex 
-            flex-col
-            md:flex-row
+            flex-row
             items-center 
             justify-start 
              text-white 
             overflow-hidden
             shadow-lg 
-            mx-0 md:mx-8
+            mx-8
             font-quantico
             glass-morphism
           "
@@ -88,7 +87,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Chatbot Generation Guide</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A modular AI chatbot built using AIML and Java to enhance student
@@ -127,14 +126,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-col 
-    md:flex-row 
+    flex-row 
     items-center
      text-white  
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-0 md:mx-8
+    mx-8
     glass-morphism
   "
           style={{
@@ -172,7 +170,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Pantry Sidekick</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A ML-powered food management app to streamline pantry inventory
@@ -219,14 +217,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-col
-    md:flex-row
+    flex-row
      text-white 
     items-center 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-0 md:mx-8
+    mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -262,7 +259,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aid-Finder</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               AidFinder is an Android application designed to assist homeless individuals and those facing food insecurity in locating nearby shelters and food banks, featuring map navigation and a review system for real-time, user-friendly support.
@@ -302,14 +299,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-col 
-    md:flex-row 
+    flex-row 
     items-center
      text-white  
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-0 md:mx-8
+    mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -345,7 +341,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">The Gandhian Code</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               Created for the Adobe Creative Challenge, celebrating 150 years of Gandhian virtues with a focus on non-violence and its relevance in modern society.
@@ -389,14 +385,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-col 
-    md:flex-row 
+    flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-0 md:mx-8
+    mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -432,7 +427,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aircraft Analysis</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A comprehensive data analysis project analyzing 100 years of aircraft incidents [1920-2020] using Python libraries uncovering trends in aviation safety, fatalities, and factors through interactive visualizations.
@@ -471,14 +466,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-col 
-    md:flex-row 
+    flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-0 md:mx-8
+    mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -514,7 +508,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Carbon Emission Calculator</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A Carbon Emission Calculator website to assess the carbon footprint of laptops by automating battery report data collection, processing CO2 emissions, and providing user-friendly insights.
@@ -551,14 +545,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-col 
-    md:flex-row 
+    flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-0 md:mx-8
+    mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -594,7 +587,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">AI-Driven Wildfire Research</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               An AI-driven wildfire risk prediction model on Microsoft Azure, utilizing IoT and satellite data for real-time analytics, paired with a user-friendly web interface for live risk data visualization.
@@ -638,14 +631,13 @@ function Projects() {
             rounded-xl 
             p-4 
             flex 
-            flex-col
-            md:flex-row
+            flex-row
             items-center 
             justify-start 
              text-white 
             overflow-hidden
             shadow-lg 
-            mx-0 md:mx-8
+            mx-8
             font-quantico
           "
           style={{
@@ -680,7 +672,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Personal portfolio website</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
             A visually engaging and highly responsive personal portfolio website built to effectively highlight my skills, projects, and accomplishments 
@@ -718,14 +710,13 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-col
-            md:flex-row
+            flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-0 md:mx-8
+            mx-8
             font-quantico
             glass-morphism
           "
@@ -761,7 +752,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Metis</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
@@ -804,14 +795,13 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-col
-            md:flex-row
+            flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-0 md:mx-8
+            mx-8
             font-quantico
             glass-morphism
           "
@@ -847,7 +837,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Ember</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
@@ -889,14 +879,13 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-col
-            md:flex-row
+            flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-0 md:mx-8
+            mx-8
             font-quantico
             glass-morphism
           "
@@ -932,7 +921,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
+          <div className="ml-4 flex-grow">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Big Picture</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A capstone desktop application that pulls a person&apos;s projects and
