@@ -103,7 +103,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Chatbot Generation Guide</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">Chatbot Generation Guide</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A modular AI chatbot built using AIML and Java to enhance student
               learning in artificial intelligence. The project emphasizes
@@ -200,7 +200,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Pantry Sidekick</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">Pantry Sidekick</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A ML-powered food management app to streamline pantry inventory
               tracking and reduce food waste, created in over 40 hours for the
@@ -303,7 +303,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Aid-Finder</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">Aid-Finder</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               AidFinder is an Android application designed to assist homeless individuals and those facing food insecurity in locating nearby shelters and food banks, featuring map navigation and a review system for real-time, user-friendly support.
             </p>
@@ -399,7 +399,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">The Gandhian Code</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">The Gandhian Code</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               Created for the Adobe Creative Challenge, celebrating 150 years of Gandhian virtues with a focus on non-violence and its relevance in modern society.
             </p>
@@ -499,7 +499,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Aircraft Analysis</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">Aircraft Analysis</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A comprehensive data analysis project analyzing 100 years of aircraft incidents [1920-2020] using Python libraries uncovering trends in aviation safety, fatalities, and factors through interactive visualizations.
             </p>
@@ -594,7 +594,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Carbon Emission Calculator</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">Carbon Emission Calculator</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A Carbon Emission Calculator website to assess the carbon footprint of laptops by automating battery report data collection, processing CO2 emissions, and providing user-friendly insights.
             </p>
@@ -687,7 +687,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">AI-Driven Wildfire Research</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">AI-Driven Wildfire Research</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               An AI-driven wildfire risk prediction model on Microsoft Azure, utilizing IoT and satellite data for real-time analytics, paired with a user-friendly web interface for live risk data visualization.
             </p>
@@ -786,7 +786,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Personal portfolio website</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200 md:text-3xl">Personal portfolio website</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
             A visually engaging and highly responsive personal portfolio website built to effectively highlight my skills, projects, and accomplishments 
             while maintaining a clean and modern aesthetic.  
@@ -862,7 +862,7 @@ function Projects() {
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
             <div className="mb-2 flex flex-wrap items-center gap-3">
-              <h2 className="font-lora text-2xl font-bold text-teal-200">Metis</h2>
+              <h2 className="font-lora text-2xl font-bold text-teal-200 md:text-3xl">Metis</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
                 🏆 1st place — HackNation (MIT &amp; Stanford)
               </span>
@@ -953,7 +953,7 @@ function Projects() {
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
             <div className="mb-2 flex flex-wrap items-center gap-3">
-              <h2 className="font-lora text-2xl font-bold text-teal-200">Ember</h2>
+              <h2 className="font-lora text-2xl font-bold text-teal-200 md:text-3xl">Ember</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
                 🏆 2nd runner-up, Local Impact — NASA Space Apps Toronto 2026
               </span>

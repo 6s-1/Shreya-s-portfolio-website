@@ -84,7 +84,7 @@ function App() {
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}
                 >
-                  <h2 className="mb-10 text-center font-lora text-2xl font-bold text-white">Experience &amp; Internships</h2>
+                  <h2 className="mb-10 text-center font-lora text-2xl font-bold text-white md:text-3xl lg:text-4xl">Experience &amp; Internships</h2>
 
                   {/* Timeline Container */}
                   <div className="relative ml-0 pl-0 pt-8" data-simplebar>
@@ -215,7 +215,7 @@ function App() {
                     height: "100%", // Ensure the div has height
                   }}
                 >
-                  <h2 className="text-2xl font-bold font-lora text-center text-white">SHREYA SAXENA</h2>
+                  <h2 className="text-center font-lora text-2xl font-bold text-white md:text-3xl lg:text-4xl">SHREYA SAXENA</h2>
                 </div>
 
 
@@ -242,7 +242,7 @@ function App() {
                   
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
-                  <h2 className="mb-8 text-2xl font-bold font-lora text-center text-white">Education</h2>
+                  <h2 className="mb-8 text-center font-lora text-2xl font-bold text-white md:text-3xl lg:text-4xl">Education</h2>
 
                   <div className="space-y-3 pt-4">
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4 shadow-xl transition-all duration-300 hover:bg-white/10 hover:shadow-2xl hover:shadow-teal-500/20">
@@ -279,7 +279,7 @@ function App() {
                     setOverlay({ page: 'research', rect });
                   }}
                 >
-                  <h2 className="text-2xl font-bold font-lora text-center text-white">Research</h2>
+                  <h2 className="text-center font-lora text-2xl font-bold text-white md:text-3xl lg:text-4xl">Research</h2>
                   <div className="absolute bottom-1 left-4 right-4">
                       <p className="text-sm leading-relaxed text-teal-300/85">Applied research and collaborations</p>
                       <div className="mt-1 flex justify-end">
@@ -331,7 +331,7 @@ function App() {
                   setOverlay({ page: 'featured', rect });
                 }}
                 >
-                  <h2 className="text-2xl font-bold font-lora text-center text-white">Awards &amp; Features</h2>
+                  <h2 className="text-center font-lora text-2xl font-bold text-white md:text-3xl lg:text-4xl">Awards &amp; Features</h2>
                   <div className="absolute bottom-1 left-4 right-4">
                       <p className="text-sm leading-relaxed text-teal-300/85">Recognition, articles, and public highlights</p>
                       <div className="mt-1 flex justify-end">
@@ -417,7 +417,7 @@ function App() {
                 >
                   <div className="flex h-full flex-col justify-between">
                     <div className="relative flex items-start justify-center">
-                      <h2 className="text-center font-lora text-xl font-bold text-white">Contact Me</h2>
+                      <h2 className="text-center font-lora text-2xl font-bold text-white md:text-3xl lg:text-4xl">Contact Me</h2>
                       <span className="absolute right-0 top-0 text-sm text-teal-300">→</span>
                     </div>
                   </div>

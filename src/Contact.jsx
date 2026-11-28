@@ -65,7 +65,7 @@ export default function Contact() {
       <div className="w-full max-w-md">
         {/* Header */}
         <div className="mb-6 text-center">
-          <h2 className="text-2xl font-lora font-bold text-white">Let's talk</h2>
+          <h2 className="font-lora text-2xl font-bold text-white md:text-3xl">Let's talk</h2>
           <p className="mt-2 text-sm text-white/70">Send me an inquiry or reach out directly</p>
         </div>
 
@@ -81,7 +81,7 @@ export default function Contact() {
           }}
         >
           <div className="mb-4 relative flex items-start justify-center">
-            <h3 className="text-lg font-bold font-lora text-center text-white">Contact Me</h3>
+            <h3 className="text-center font-lora text-xl font-bold text-white">Contact Me</h3>
             <span className="absolute right-0 top-0 text-sm text-teal-300">→</span>
           </div>
 
