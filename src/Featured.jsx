@@ -74,9 +74,17 @@ const awardItems = [
 const featuredItems = [
   {
     meta: "UBC Okanagan News",
+    title: "\"We Picked Mobility Over a Mortgage\"",
+    description:
+      "A profile ahead of the debate on why my generation's choices are deliberate, not failures. \"We're not naïve about how hard things are. We just refuse to treat the same hard problems as impossible to solve.\"",
+    link: "https://news.ok.ubc.ca/2026/09/10/merrifield-saxena-say-their-roots-prove-the-world-is-getting-better/",
+    note: "Debate preview",
+  },
+  {
+    meta: "UBC Okanagan News",
     title: "UBC Okanagan Debates: Are We Leaving a Better World for the Next Generation?",
     description:
-      "At 22, I was the youngest person to participate in UBC Okanagan Debates, arguing the yes side at the Kelowna Community Theatre alongside Troika CEO Renée Merrifield. \"This was never your generation against mine. It is all of us against the problems.\"",
+      "At 22, I was the youngest debater at UBC Debates, arguing the yes side at the Kelowna Community Theatre alongside Troika CEO Renée Merrifield. \"This was never your generation against mine. It is all of us against the problems.\"",
     link: "https://news.ok.ubc.ca/2026/09/23/are-we-leaving-a-better-world-for-the-next-generation-2/",
     note: "Public debate",
   },
