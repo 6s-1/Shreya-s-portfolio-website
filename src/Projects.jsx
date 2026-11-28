@@ -1,5 +1,4 @@
 import React from "react";
-import { Compass, Flame, LayoutDashboard } from "lucide-react";
 import Starfield from "./Starfield";
 
 function Projects() {
@@ -842,12 +841,16 @@ function Projects() {
         >
           {/* Icon Section */}
           <div className="relative flex w-32 flex-col items-center md:w-52 lg:w-60">
-            <div
-              className="flex h-32 w-32 items-center justify-center rounded-xl border border-white/10 bg-white/5 md:h-44 md:w-44 lg:h-52 lg:w-52"
-              style={{ filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))" }}
+            <object
+              type="image/svg+xml"
+              data={getAssetPath("metis.svg")}
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              style={{
+                filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
+              }}
             >
-              <Compass className="h-12 w-12 text-teal-200 md:h-16 md:w-16" strokeWidth={1.5} />
-            </div>
+              Your browser does not support SVG.
+            </object>
 
             <a
               href="https://github.com/6s-1/Metis"
@@ -879,11 +882,18 @@ function Projects() {
               <li>Background and content scripts that act on the active tab.</li>
               <li>Published to Mozilla Add-ons with a companion landing site.</li>
             </ul>
-            <h3 className="mb-1 flex flex-wrap items-center font-lora text-base font-semibold">
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
-              <span className="font-sans text-sm font-normal text-white/80">
-                TypeScript · React · Vite · Rust · WebExtensions (Manifest V3)
-              </span>
+              <img
+                src="metis_stack.svg"
+                alt="Tech Stack Icon"
+                style={{
+                  filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
+                  width: "19rem",
+                  height: "3rem",
+                  marginLeft: "0.25rem",
+                }}
+              />
             </h3>
             <div className="mt-2 flex flex-wrap gap-4 text-sm">
               <a
@@ -933,12 +943,16 @@ function Projects() {
         >
           {/* Icon Section */}
           <div className="relative flex w-32 flex-col items-center md:w-52 lg:w-60">
-            <div
-              className="flex h-32 w-32 items-center justify-center rounded-xl border border-white/10 bg-white/5 md:h-44 md:w-44 lg:h-52 lg:w-52"
-              style={{ filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))" }}
+            <object
+              type="image/svg+xml"
+              data={getAssetPath("ember.svg")}
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              style={{
+                filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
+              }}
             >
-              <Flame className="h-12 w-12 text-orange-300 md:h-16 md:w-16" strokeWidth={1.5} />
-            </div>
+              Your browser does not support SVG.
+            </object>
 
             <a
               href="https://github.com/6s-1/modis-viirs-fire-harmonisation"
@@ -972,11 +986,18 @@ function Projects() {
               <li>Cuts yearly error from 8.3% to 5.7% Canada-wide against held-out VIIRS years.</li>
               <li>Validated against NBAC burned area, showing no step at the 2012 sensor change.</li>
             </ul>
-            <h3 className="mb-1 flex flex-wrap items-center font-lora text-base font-semibold">
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
-              <span className="font-sans text-sm font-normal text-white/80">
-                Python · JavaScript · Cloudflare Workers · NASA FIRMS
-              </span>
+              <img
+                src="ember_stack.svg"
+                alt="Tech Stack Icon"
+                style={{
+                  filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
+                  width: "16rem",
+                  height: "3rem",
+                  marginLeft: "0.25rem",
+                }}
+              />
             </h3>
             <div className="mt-2 flex flex-wrap gap-4 text-sm">
               <a
@@ -1018,12 +1039,16 @@ function Projects() {
         >
           {/* Icon Section */}
           <div className="relative flex w-32 flex-col items-center md:w-52 lg:w-60">
-            <div
-              className="flex h-32 w-32 items-center justify-center rounded-xl border border-white/10 bg-white/5 md:h-44 md:w-44 lg:h-52 lg:w-52"
-              style={{ filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))" }}
+            <object
+              type="image/svg+xml"
+              data={getAssetPath("bigpicture.svg")}
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              style={{
+                filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
+              }}
             >
-              <LayoutDashboard className="h-12 w-12 text-teal-200 md:h-16 md:w-16" strokeWidth={1.5} />
-            </div>
+              Your browser does not support SVG.
+            </object>
 
             <a
               href="https://github.com/6s-1/Big-Picture"
@@ -1050,11 +1075,18 @@ function Projects() {
               <li>ATS job match scoring and learning recommendations.</li>
               <li>Project scanning with similarity detection and exclusions.</li>
             </ul>
-            <h3 className="mb-1 flex flex-wrap items-center font-lora text-base font-semibold">
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
-              <span className="font-sans text-sm font-normal text-white/80">
-                Electron · React · Vite · Python · SQLite · Docker
-              </span>
+              <img
+                src="bigpicture_stack.svg"
+                alt="Tech Stack Icon"
+                style={{
+                  filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
+                  width: "19rem",
+                  height: "3rem",
+                  marginLeft: "0.25rem",
+                }}
+              />
             </h3>
           </div>
         </div>

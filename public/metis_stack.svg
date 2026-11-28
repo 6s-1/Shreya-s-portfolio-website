@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 50" width="350" height="50">
+  <!-- TypeScript -->
+  <g transform="translate(6 7)">
+    <rect width="36" height="36" rx="5" fill="#3178c6"/>
+    <text x="18" y="25" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">TS</text>
+  </g>
+
+  <!-- React -->
+  <g transform="translate(52 25)">
+    <circle r="3.6" fill="#61dafb"/>
+    <g fill="none" stroke="#61dafb" stroke-width="2">
+      <ellipse rx="16.5" ry="6.3"/>
+      <ellipse rx="16.5" ry="6.3" transform="rotate(60)"/>
+      <ellipse rx="16.5" ry="6.3" transform="rotate(120)"/>
+    </g>
+  </g>
+
+  <!-- Vite -->
+  <g transform="translate(90 8)">
+    <path d="M18 2 L34 6 L19 34 L2 6 Z" fill="#646cff"/>
+    <path d="M18 2 L34 6 L19 34 Z" fill="#9499ff"/>
+    <path d="M19 9 l-4 9 h5 l-3 10 9 -13 h-5 l4 -6 Z" fill="#ffd62e"/>
+  </g>
+
+  <!-- Rust -->
+  <g transform="translate(134 8)">
+    <circle cx="18" cy="18" r="17" fill="#2b2b2b"/>
+    <circle cx="18" cy="18" r="10.5" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+    <rect x="12" y="12" width="7" height="12" fill="#ffffff"/>
+    <path d="M19 12 h4 a3.4 3.4 0 0 1 0 6.8 h-4 Z" fill="#ffffff"/>
+    <path d="M19 19 h3.5 l3.5 5 h-4 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- Firefox / WebExtensions -->
+  <g transform="translate(178 8)">
+    <circle cx="18" cy="18" r="17" fill="#ff7139"/>
+    <path d="M18 3 a15 15 0 1 0 0.1 0 Z" fill="#ff4f00" opacity="0.35"/>
+    <path d="M26 10 q6 6 3 14 q-3 8 -11 9 q7 -5 7 -12 q0 -7 -6 -10 q4 -1 7 -1 Z" fill="#ffbd4f"/>
+    <circle cx="14" cy="17" r="5.5" fill="#ffffff" opacity="0.85"/>
+  </g>
+
+  <!-- HTML5 -->
+  <g transform="translate(222 8)">
+    <path d="M3 2 h30 l-2.7 31 L18 36 L5.7 33 Z" fill="#e34f26"/>
+    <path d="M18 5 v28.2 l9.8 -2.5 L30 5 Z" fill="#ef652a"/>
+    <path d="M10 11 h16 l-0.5 5 H15 l0.4 4 h10 l-1.2 11 L18 32.6 L11.7 31 l-0.4-5 h4 l0.2 2.4 L18 29 l2.5-0.7 l0.3-3.3 H10.9 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- CSS3 -->
+  <g transform="translate(266 8)">
+    <path d="M3 2 h30 l-2.7 31 L18 36 L5.7 33 Z" fill="#1572b6"/>
+    <path d="M18 5 v28.2 l9.8 -2.5 L30 5 Z" fill="#33a9dc"/>
+    <path d="M10 11 h16 l-0.5 5 H15 l0.4 4 h10 l-1.2 11 L18 32.6 L11.7 31 l-0.4-5 h4 l0.2 2.4 L18 29 l2.5-0.7 l0.3-3.3 H10.9 Z" fill="#ffffff"/>
+  </g>
+</svg>
