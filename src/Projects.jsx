@@ -904,7 +904,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "15rem",
+                  width: "11.4rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -1003,18 +1003,15 @@ function Projects() {
               </span>
             </div>
             <p className="text-xs md:text-sm lg:text-base mb-2">
-              Ember joins 26 years of NASA MODIS and VIIRS fire detections into one
-              comparable record for Canada, so any season can be read against the 25
-              before it. VIIRS finds 4.31x as many fire cell-days as MODIS, leaving a
-              seam in 2012; Ember converts the whole record to VIIRS-equivalent fire
-              cell-days so the years sit on one scale.
+              Joins 26 years of NASA MODIS and VIIRS fire detections into one
+              comparable record for Canada, so any fire season can be read against the 25 before it.
             </p>
 
             <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
-              <li>Burning activity calendar for any area of Canada, Nov 2000 to today.</li>
-              <li>Cuts yearly error from 8.3% to 5.7% Canada-wide against held-out VIIRS years.</li>
-              <li>Validated against NBAC burned area, showing no step at the 2012 sensor change.</li>
+              <li>Burning activity calendar for all of Canada.</li>
+              <li>Cuts yearly error from 8.3% to 5.7%.</li>
+              <li>Validated against NBAC with no 2012 seam.</li>
             </ul>
             <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
@@ -1023,7 +1020,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "13rem",
+                  width: "9.8rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -1117,7 +1114,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "16rem",
+                  width: "12.1rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
