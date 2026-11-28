@@ -1029,16 +1029,6 @@ function Projects() {
                 }}
               />
             </h3>
-            <div className="mt-2 flex flex-wrap gap-4 text-sm">
-              <a
-                href="https://github.com/6s-1/modis-viirs-fire-harmonisation"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-teal-300 underline transition-colors hover:text-teal-200"
-              >
-                View the code
-              </a>
-            </div>
           </div>
         </div>
 
