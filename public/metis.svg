@@ -13,8 +13,8 @@
     </filter>
   </defs>
 
-  <rect x="0" y="0" width="300" height="300" rx="13" fill="url(#mBg)"/>
-  <g transform="translate(150 150) scale(1.0714) translate(-150 -150)">
+  <rect x="0" y="0" width="300" height="300" fill="url(#mBg)"/>
+  <g transform="translate(150 150) scale(1.16) translate(-150 -150)">
 
   <!-- browser window -->
   <g filter="url(#mShadow)">

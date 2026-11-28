@@ -67,7 +67,7 @@ function Projects() {
               <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -162,7 +162,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("pantry_sidekick.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -266,7 +266,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aid_finder.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -362,7 +362,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("gandhian.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -462,7 +462,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aircraft.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -557,7 +557,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("carbon.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -650,7 +650,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("wildfire.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -750,7 +750,7 @@ function Projects() {
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -844,7 +844,7 @@ function Projects() {
             <object
               type="image/svg+xml"
               data={getAssetPath("metis.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -961,7 +961,7 @@ function Projects() {
             <object
               type="image/svg+xml"
               data={getAssetPath("ember.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -1072,7 +1072,7 @@ function Projects() {
             <object
               type="image/svg+xml"
               data={getAssetPath("bigpicture.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
