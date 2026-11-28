@@ -62,7 +62,7 @@ function App() {
         <Route
           path="/"
           element={
-            <div id="home-root" className="h-screen w-full flex items-center justify-center relative overflow-hidden">
+            <div id="home-root" className="min-h-screen w-full flex items-center justify-center relative overflow-x-hidden py-8 lg:h-screen lg:overflow-hidden lg:py-0">
               {/* SVG Background Layer */}
               <div className="fixed top-0 left-0 w-full h-full" style={{ zIndex: 2, pointerEvents: 'none', opacity: 0.5 }}>
                 <object
@@ -74,10 +74,10 @@ function App() {
               </div>
 
               {/* Content Layer */}
-              <div id="home-grid" className="grid h-full w-full grid-cols-[repeat(10,_1fr)] grid-rows-[repeat(15,_minmax(50px,_auto))] gap-y-5 gap-x-5 p-4 pr-2 pt-14 xl:m-32 lg:m-16 m:m-4 relative" style={{ zIndex: 10 }}>
+              <div id="home-grid" className="relative mx-auto grid w-full max-w-[1600px] grid-cols-1 gap-5 px-4 py-6 lg:h-full lg:grid-cols-[repeat(10,_1fr)] lg:grid-rows-[repeat(10,_minmax(50px,_1fr))] lg:px-10 lg:py-10 xl:px-20" style={{ zIndex: 10 }}>
 
                 {/* Work Experience Section */}
-                <div className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl  p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200  text-white glass-morphism" style={{
+                <div className="lg:col-start-7 lg:col-end-12 lg:row-start-1 lg:row-end-8 rounded-xl p-6 max-h-[70vh] overflow-y-auto lg:max-h-none  bounce-on-load transform transition-transform duration-200  text-white glass-morphism" style={{
                   backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
@@ -205,7 +205,7 @@ function App() {
 
                 {/* Personal Name Section */}
                 <div
-                  className="flex items-center justify-center col-start-4 col-end-7 row-start-1 row-end-2 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
+                  className="flex items-center justify-center lg:col-start-4 lg:col-end-7 lg:row-start-1 lg:row-end-2 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -221,7 +221,7 @@ function App() {
 
                 {/* Personal Face Section */}
                 <div
-                  className="flex items-center justify-center col-start-4 col-end-7 row-start-2 row-end-6 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
+                  className="flex min-h-[260px] items-center justify-center lg:min-h-0 lg:col-start-4 lg:col-end-7 lg:row-start-2 lg:row-end-6 rounded-xl text-white bounce-on-load glass-morphism hover:brightness-110 transition-all duration-300"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -235,7 +235,7 @@ function App() {
                 </div>
 
                 {/* Education Section */}
-                <div className="col-start-4 col-end-7 row-start-6 row-end-9 rounded-xl p-4 text-white bounce-on-load transform transition-transform duration-200 overflow-y-auto custom-scrollbar glass-morphism" style={{
+                <div className="lg:col-start-4 lg:col-end-7 lg:row-start-6 lg:row-end-9 rounded-xl p-4 text-white bounce-on-load transform transition-transform duration-200 overflow-y-auto custom-scrollbar glass-morphism" style={{
                   backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
@@ -266,7 +266,7 @@ function App() {
 
                 {/* Research Section */}
                 <div
-                  className="col-start-4 col-end-7 row-start-9 row-end-11 rounded-xl p-4 text-white bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer overflow-hidden glass-morphism relative"
+                  className="lg:col-start-4 lg:col-end-7 lg:row-start-9 lg:row-end-11 min-h-[140px] rounded-xl p-4 text-white bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer overflow-hidden glass-morphism relative"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -291,7 +291,7 @@ function App() {
 
                 {/* Project Section */}
                 <div
-                  className="col-start-1 col-end-4 row-start-1 row-end-8 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
+                  className="lg:col-start-1 lg:col-end-4 lg:row-start-1 lg:row-end-8 rounded-xl flex min-h-[280px] items-center justify-center lg:min-h-0 bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -318,7 +318,7 @@ function App() {
 
 
                 {/* Featured Section */}
-                <div className="col-start-9 col-end-12 row-start-8 row-end-11 rounded-xl p-4 bounce-on-load transform transition-all duration-300 text-white cursor-pointer overflow-hidden glass-morphism relative" style={{
+                <div className="lg:col-start-9 lg:col-end-12 lg:row-start-8 lg:row-end-11 min-h-[140px] rounded-xl p-4 bounce-on-load transform transition-all duration-300 text-white cursor-pointer overflow-hidden glass-morphism relative" style={{
                   backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
@@ -346,7 +346,7 @@ function App() {
                 {/* Resume Section with SVG Button */}
                 <button
                   type="button"
-                  className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
+                  className="lg:col-start-1 lg:col-end-4 lg:row-start-8 lg:row-end-11 rounded-xl flex min-h-[220px] items-center justify-center lg:min-h-0 bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -401,7 +401,7 @@ function App() {
 
                 {/* Contact Buttons */}
                 <div
-                  className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
+                  className="lg:col-start-7 lg:col-end-9 lg:row-start-8 lg:row-end-11 min-h-[140px] rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",

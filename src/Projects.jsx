@@ -34,8 +34,8 @@ function Projects() {
       </div>
 
       <div
-        className="container mx-auto grid grid-cols-3 grid-rows-11 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
-        style={{ gridTemplateColumns: "1fr 1fr 1fr", zIndex: 10 }}
+        className="container relative mx-auto grid grid-cols-1 gap-4 px-4 pb-4 pt-1 md:grid-cols-3 md:grid-rows-11"
+        style={{ zIndex: 10 }}
       >
         {/* Section 1 */}
         <div
@@ -45,13 +45,14 @@ function Projects() {
             rounded-xl 
             p-4 
             flex 
-            flex-row 
+            flex-col
+            md:flex-row
             items-center 
             justify-start 
              text-white 
             overflow-hidden
             shadow-lg 
-            mx-8
+            mx-0 md:mx-8
             font-quantico
             glass-morphism
           "
@@ -63,11 +64,11 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="group/art relative">
+          <div className="relative">
               <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -87,7 +88,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Chatbot Generation Guide</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A modular AI chatbot built using AIML and Java to enhance student
@@ -126,13 +127,14 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col 
+    md:flex-row 
     items-center
      text-white  
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 md:mx-8
     glass-morphism
   "
           style={{
@@ -143,12 +145,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("pantry_sidekick.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -170,7 +172,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Pantry Sidekick</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A ML-powered food management app to streamline pantry inventory
@@ -217,13 +219,14 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col
+    md:flex-row
      text-white 
     items-center 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 md:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -233,12 +236,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aid_finder.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -259,7 +262,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aid-Finder</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               AidFinder is an Android application designed to assist homeless individuals and those facing food insecurity in locating nearby shelters and food banks, featuring map navigation and a review system for real-time, user-friendly support.
@@ -299,13 +302,14 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col 
+    md:flex-row 
     items-center
      text-white  
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 md:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -315,12 +319,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("gandhian.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -341,7 +345,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">The Gandhian Code</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               Created for the Adobe Creative Challenge, celebrating 150 years of Gandhian virtues with a focus on non-violence and its relevance in modern society.
@@ -385,13 +389,14 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col 
+    md:flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 md:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -401,12 +406,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aircraft.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -427,7 +432,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aircraft Analysis</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A comprehensive data analysis project analyzing 100 years of aircraft incidents [1920-2020] using Python libraries uncovering trends in aviation safety, fatalities, and factors through interactive visualizations.
@@ -466,13 +471,14 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col 
+    md:flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 md:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -482,12 +488,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("carbon.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -508,7 +514,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Carbon Emission Calculator</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A Carbon Emission Calculator website to assess the carbon footprint of laptops by automating battery report data collection, processing CO2 emissions, and providing user-friendly insights.
@@ -545,13 +551,14 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col 
+    md:flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 md:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -561,12 +568,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("wildfire.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -587,7 +594,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">AI-Driven Wildfire Research</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               An AI-driven wildfire risk prediction model on Microsoft Azure, utilizing IoT and satellite data for real-time analytics, paired with a user-friendly web interface for live risk data visualization.
@@ -631,13 +638,14 @@ function Projects() {
             rounded-xl 
             p-4 
             flex 
-            flex-row 
+            flex-col
+            md:flex-row
             items-center 
             justify-start 
              text-white 
             overflow-hidden
             shadow-lg 
-            mx-8
+            mx-0 md:mx-8
             font-quantico
           "
           style={{
@@ -648,11 +656,11 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="group/art relative">
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -672,7 +680,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Personal portfolio website</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
             A visually engaging and highly responsive personal portfolio website built to effectively highlight my skills, projects, and accomplishments 
@@ -710,13 +718,14 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-row
+            flex-col
+            md:flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-8
+            mx-0 md:mx-8
             font-quantico
             glass-morphism
           "
@@ -728,11 +737,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("metis.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -742,17 +751,17 @@ function Projects() {
 
             {/* Code Button */}
             <a
-              href="https://github.com/6s-1/Metis"
+              href="https://addons.mozilla.org/en-GB/firefox/addon/metis/"
               target="_blank"
               rel="noopener noreferrer"
               className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons">code</span>
+              <span className="material-icons">run</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Metis</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
@@ -784,24 +793,6 @@ function Projects() {
                 }}
               />
             </h3>
-            <div className="mt-2 flex flex-wrap gap-4 text-sm">
-              <a
-                href="https://metistech.lovable.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-teal-300 underline transition-colors hover:text-teal-200"
-              >
-                Website
-              </a>
-              <a
-                href="https://addons.mozilla.org/en-GB/firefox/addon/metis/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-teal-300 underline transition-colors hover:text-teal-200"
-              >
-                Get the Firefox add-on
-              </a>
-            </div>
           </div>
         </div>
 
@@ -813,13 +804,14 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-row
+            flex-col
+            md:flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-8
+            mx-0 md:mx-8
             font-quantico
             glass-morphism
           "
@@ -831,11 +823,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("ember.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -855,7 +847,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Ember</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
@@ -897,13 +889,14 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-row
+            flex-col
+            md:flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-8
+            mx-0 md:mx-8
             font-quantico
             glass-morphism
           "
@@ -915,11 +908,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="group/art relative">
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("bigpicture.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -939,7 +932,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="mt-4 w-full flex-grow md:ml-4 md:mt-0">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Big Picture</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A capstone desktop application that pulls a person&apos;s projects and
