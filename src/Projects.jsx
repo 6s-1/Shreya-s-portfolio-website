@@ -25,10 +25,10 @@ function Projects() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 pt-6 pb-2 md:pt-8 md:pb-3 lg:pt-10 lg:pb-4">
-        <div className="mb-3 text-left md:text-center">
-          <h1 className="font-[Lora] text-4xl font-bold text-white md:text-5xl lg:text-6xl">Projects</h1>
-          <p className="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:py-14 lg:py-16">
+        <div className="mb-8 text-center">
+          <h1 className="font-lora text-4xl font-bold text-white md:text-5xl lg:text-6xl">Projects</h1>
+          <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
           </p>
         </div>
       </div>
@@ -102,7 +102,7 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Chatbot Generation Guide</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Chatbot Generation Guide</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A modular AI chatbot built using AIML and Java to enhance student
               learning in artificial intelligence. The project emphasizes
@@ -110,13 +110,13 @@ function Projects() {
               accessibility.
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>Interactive AI-driven chatbot for learning enhancement.</li>
               <li>Modular design with customizability and scalability.</li>
               <li>Comprehensive setup guide for easy integration and use.</li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="chatbot_stack.svg"
@@ -199,14 +199,14 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Pantry Sidekick</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Pantry Sidekick</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A ML-powered food management app to streamline pantry inventory
               tracking and reduce food waste, created in over 40 hours for the
               Girls in Tech Hackathon 2024.
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>
                 Real-time pantry item recognition using YOLOv8 with CUDA and a
@@ -221,7 +221,7 @@ function Projects() {
                 minimize food waste.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="pantry_stack.svg"
@@ -302,12 +302,12 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Aid-Finder</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Aid-Finder</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               AidFinder is an Android application designed to assist homeless individuals and those facing food insecurity in locating nearby shelters and food banks, featuring map navigation and a review system for real-time, user-friendly support.
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>Real-time geolocation with GPS APIs.</li>
               <li>Map frameworks for dynamic routing to shelters/food banks.</li>
@@ -316,7 +316,7 @@ function Projects() {
               </li>
 
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="aid_stack.svg"
@@ -398,11 +398,11 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">The Gandhian Code</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">The Gandhian Code</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               Created for the Adobe Creative Challenge, celebrating 150 years of Gandhian virtues with a focus on non-violence and its relevance in modern society.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>
                 Built with Adobe XD featuring scroll-based interactions, smooth
@@ -417,7 +417,7 @@ function Projects() {
                 for easy navigation and engagement.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="gandhi_stack.svg"
@@ -498,11 +498,11 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Aircraft Analysis</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Aircraft Analysis</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A comprehensive data analysis project analyzing 100 years of aircraft incidents [1920-2020] using Python libraries uncovering trends in aviation safety, fatalities, and factors through interactive visualizations.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>Extracted incident data using BeautifulSoup for web scraping.</li>
               <li>Analyzed trends with pandas and numpy, visualized using matplotlib, seaborn, and plotly.</li>
@@ -511,7 +511,7 @@ function Projects() {
                 timing, and operator locations.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="aircraft_stack.svg"
@@ -593,17 +593,17 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Carbon Emission Calculator</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Carbon Emission Calculator</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               A Carbon Emission Calculator website to assess the carbon footprint of laptops by automating battery report data collection, processing CO2 emissions, and providing user-friendly insights.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>Backend in Django with APIs to calculate CO2 emissions from battery report data.</li>
               <li>Automated battery report data collection and processing, storing results in a Postgres database.</li>
               <li>Web interface with Bootstrap for viewing power consumption and tracking emissions.</li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="carbon_stack.svg"
@@ -686,11 +686,11 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">AI-Driven Wildfire Research</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">AI-Driven Wildfire Research</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
               An AI-driven wildfire risk prediction model on Microsoft Azure, utilizing IoT and satellite data for real-time analytics, paired with a user-friendly web interface for live risk data visualization.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
               <li>
                 IoT and satellite remote sensing data utilised via Microsoft Azure for
@@ -705,7 +705,7 @@ function Projects() {
                 support wildfire management.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="wildfire_stack.svg"
@@ -785,20 +785,20 @@ function Projects() {
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Personal portfolio website</h2>
+            <h2 className="mb-2 font-lora text-2xl font-bold text-teal-200">Personal portfolio website</h2>
             <p className="text-sm md:text-base lg:text-lg mb-2">
             A visually engaging and highly responsive personal portfolio website built to effectively highlight my skills, projects, and accomplishments 
             while maintaining a clean and modern aesthetic.  
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
             <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
             <li>Designed using the Bento Box method for a clean and modular layout.</li>
   <li>Built with custom-built SVG graphics for a unique and engaging design.</li>
   <li>Hosted with GitHub Actions for CI/CD, following an iterative development process.</li>
 
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="website_stack.svg"

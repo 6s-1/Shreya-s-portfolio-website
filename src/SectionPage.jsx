@@ -32,7 +32,7 @@ function SectionPage({ eyebrow, title, subtitle, items, groups }) {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:py-14 lg:py-16">
         <div className="mb-8 text-center">
-          <h1 className="font-[Lora] text-4xl font-bold text-white md:text-5xl lg:text-6xl">
+          <h1 className="font-lora text-4xl font-bold text-white md:text-5xl lg:text-6xl">
             {title}
           </h1>
           <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
@@ -47,7 +47,7 @@ function SectionPage({ eyebrow, title, subtitle, items, groups }) {
           >
             {section.heading && (
               <div className="mb-6 flex items-center gap-4">
-                <h2 className="font-[Lora] text-2xl font-bold text-white md:text-3xl">
+                <h2 className="font-lora text-2xl font-bold text-white md:text-3xl">
                   {section.heading}
                 </h2>
                 <div className="h-px flex-1 bg-gradient-to-r from-teal-300/40 to-transparent" />
@@ -91,7 +91,7 @@ function SectionPage({ eyebrow, title, subtitle, items, groups }) {
               </div>
 
               {item.title && (
-                <h2 className="mb-3 font-[Lora] text-2xl font-bold text-teal-200 md:text-3xl">
+                <h2 className="mb-3 font-lora text-2xl font-bold text-teal-200 md:text-3xl">
                   {item.title}
                 </h2>
               )}
