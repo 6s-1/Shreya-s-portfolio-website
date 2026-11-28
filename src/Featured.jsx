@@ -24,6 +24,8 @@ const awardItems = [
     title: "Henderson Award for International Development",
     description:
       "Awarded for contributions to international development work during my time at UBC.",
+    link: "https://www.linkedin.com/posts/shreya--saxena_hendersonawardininternationaldevelopment-ugcPost-7478214869490614273-Rukv/",
+    linkLabel: "See the post",
     note: "2025",
   },
   {
@@ -31,6 +33,8 @@ const awardItems = [
     title: "Student Involvement and Leadership Award",
     description:
       "Recognizing sustained leadership across campus organizations, including founding the AI Club.",
+    link: "https://www.linkedin.com/posts/shreya--saxena_studentleadership-ubcokanagan-womeninstem-ugcPost-7455092258883887104-vVrW/",
+    linkLabel: "See the post",
     note: "2026",
   },
   {
@@ -83,12 +87,13 @@ const featuredItems = [
     note: "Campus feature",
   },
   {
-    meta: "Instagram",
-    title: "ABSA Inspire Me",
+    meta: "AI Club",
+    title: "Absa Inspire Me Conference 2024",
     description:
-      "A social highlight capturing an 'ABSA Inspire Me' moment and moments from my community work.",
+      "Attending the Absa Inspire Me Conference in Nairobi with the Artificial Intelligence Club, where we met Maureen Bandari and heard how she applies AI to skin diagnosis in her business.",
     link: "https://www.instagram.com/p/C8qM4DHPWwF/?img_index=1",
-    note: "Social feature",
+    linkLabel: "See the post",
+    note: "Conference highlight",
   },
 ];
 
