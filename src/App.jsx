@@ -318,7 +318,7 @@ function App() {
 
 
                 {/* Featured Section */}
-                <div className="col-start-8 col-end-12 row-start-8 row-end-11 rounded-xl p-4 bounce-on-load transform transition-all duration-300 text-white cursor-pointer overflow-hidden glass-morphism relative" style={{
+                <div className="col-start-7 col-end-11 row-start-8 row-end-11 rounded-xl p-4 bounce-on-load transform transition-all duration-300 text-white cursor-pointer overflow-hidden glass-morphism relative" style={{
                   backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
@@ -401,7 +401,7 @@ function App() {
 
                 {/* Contact Buttons */}
                 <div
-                  className="col-start-7 col-end-8 row-start-8 row-end-11 rounded-xl p-3 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
+                  className="col-start-11 col-end-12 row-start-8 row-end-11 rounded-xl p-3 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
