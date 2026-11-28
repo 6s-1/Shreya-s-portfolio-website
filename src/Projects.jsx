@@ -63,11 +63,11 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="relative">
+          <div className="group/art relative">
               <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -80,23 +80,9 @@ function Projects() {
               href="https://github.com/6s-1/AI-CLUB-CHATBOT-Generator"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-                absolute 
-                bottom-4 
-                right-4 
-                bg-gray-700 
-                hover:bg-gray-600 
-                text-white 
-                font-semibold 
-                px-4 
-                py-2 
-                rounded-lg 
-                flex 
-                items-center
-                text-sm
-              "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -157,12 +143,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("pantry_sidekick.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -176,24 +162,10 @@ function Projects() {
               href="https://github.com/6s-1/Pantry-Sidekick_GIT-Hackathon-2024"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
 
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -261,12 +233,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aid_finder.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -280,23 +252,9 @@ function Projects() {
               href="https://github.com/6s-1/AID-FINDER"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -357,12 +315,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("gandhian.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -376,23 +334,9 @@ function Projects() {
               href="https://xd.adobe.com/view/5d2d754b-6f35-47aa-6c67-0677db5b3444-2b1c/"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">run</span>
+              <span className="material-icons">run</span>
             </a>
           </div>
 
@@ -457,12 +401,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aircraft.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -476,23 +420,9 @@ function Projects() {
               href="https://github.com/6s-1/Century-of-Skies-Analyzing-100-Years-of-Aircraft-Incident-Data-"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -552,12 +482,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("carbon.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -571,23 +501,9 @@ function Projects() {
               href="https://github.com/6s-1/Carbon-Emission-Calculator"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -645,12 +561,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("wildfire.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -664,23 +580,9 @@ function Projects() {
               href="https://app.powerbi.com/view?r=eyJrIjoiMDdjMjY4YTQtMjI1ZC00OGFhLTk1MGItNTMwNGY5YjRmYzQzIiwidCI6IjJiODMyY2E0LWM0ODQtNDE2Yi04NjE0LTVkNWQ3M2IwYjk0MSJ9"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">run</span>
+              <span className="material-icons">run</span>
             </a>
           </div>
 
@@ -746,11 +648,11 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="relative">
+          <div className="group/art relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -763,23 +665,9 @@ function Projects() {
               href="https://github.com/6s-1/Shreya-s-portfolio-website"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-                absolute 
-                bottom-4 
-                right-4 
-                bg-gray-700 
-                hover:bg-gray-600 
-                text-white 
-                font-semibold 
-                px-4 
-                py-2 
-                rounded-lg 
-                flex 
-                items-center
-                text-sm
-              "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -840,11 +728,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("metis.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -857,23 +745,9 @@ function Projects() {
               href="https://github.com/6s-1/Metis"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
@@ -957,11 +831,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("ember.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -974,23 +848,9 @@ function Projects() {
               href="https://6s-1.github.io/modis-viirs-fire-harmonisation/"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">run</span>
+              <span className="material-icons">run</span>
             </a>
           </div>
 
@@ -1055,11 +915,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="group/art relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("bigpicture.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg transition-transform duration-300 ease-out group-hover/art:scale-105"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -1072,23 +932,9 @@ function Projects() {
               href="https://github.com/6s-1/Big-Picture"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
