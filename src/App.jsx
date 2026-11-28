@@ -424,10 +424,10 @@ function App() {
 
 
                   {/* Contact Buttons */}
-                  <div className="mt-auto flex flex-wrap items-center justify-center gap-2">
+                  <div className="mt-auto flex flex-wrap items-center justify-center gap-1.5">
                     {/* GitHub Button */}
                     <div
-                      className="relative h-10 w-10 transform cursor-pointer transition-all duration-300 hover:brightness-125"
+                      className="relative h-7 w-7 transform cursor-pointer transition-all duration-300 hover:brightness-125"
                         onClick={(e) => {
                           e.stopPropagation();
                             window.open("https://github.com/6s-1", "_blank", "noopener noreferrer");
@@ -445,7 +445,7 @@ function App() {
 
                     {/* Gmail Button */}
                     <div
-                      className="relative h-10 w-10 transform cursor-pointer transition-all duration-300 hover:brightness-125"
+                      className="relative h-7 w-7 transform cursor-pointer transition-all duration-300 hover:brightness-125"
                       onClick={async (e) => {
                         e.stopPropagation();
                         const emailAddress = "shreya.saxena@gmail.com";
@@ -476,7 +476,7 @@ function App() {
 
                     {/* LinkedIn Button */}
                     <div
-                      className="relative h-10 w-10 transform cursor-pointer transition-all duration-300 hover:brightness-125"
+                      className="relative h-7 w-7 transform cursor-pointer transition-all duration-300 hover:brightness-125"
                       onClick={(e) => {
                         e.stopPropagation();
                         window.open(
