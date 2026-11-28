@@ -318,7 +318,7 @@ function App() {
 
 
                 {/* Featured Section */}
-                <div className="col-start-7 col-end-11 row-start-8 row-end-11 rounded-xl p-4 bounce-on-load transform transition-all duration-300 text-white cursor-pointer overflow-hidden glass-morphism relative" style={{
+                <div className="col-start-9 col-end-12 row-start-8 row-end-11 rounded-xl p-4 bounce-on-load transform transition-all duration-300 text-white cursor-pointer overflow-hidden glass-morphism relative" style={{
                   backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
                   WebkitBackdropFilter: "blur(20px) saturate(180%)",
@@ -401,7 +401,7 @@ function App() {
 
                 {/* Contact Buttons */}
                 <div
-                  className="col-start-11 col-end-12 row-start-8 row-end-11 rounded-xl p-3 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
+                  className="col-start-7 col-end-9 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load flex flex-col justify-between glass-morphism cursor-pointer relative"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -416,15 +416,18 @@ function App() {
                   }}
                 >
                   <div className="flex h-full flex-col justify-between">
-                    <h2 className="text-center font-lora text-xl font-semibold text-white">Contact Me</h2>
+                    <div className="relative flex items-start justify-center">
+                      <h2 className="text-center font-lora text-xl font-semibold text-white">Contact Me</h2>
+                      <span className="absolute right-0 top-0 text-sm text-teal-300">→</span>
+                    </div>
                   </div>
 
 
                   {/* Contact Buttons */}
-                  <div className="mt-auto flex flex-wrap items-center justify-center gap-1.5">
+                  <div className="flex justify-around items-center gap-4 mt-auto">
                     {/* GitHub Button */}
                     <div
-                      className="relative h-7 w-7 transform cursor-pointer transition-all duration-300 hover:brightness-125"
+                      className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
                         onClick={(e) => {
                           e.stopPropagation();
                             window.open("https://github.com/6s-1", "_blank", "noopener noreferrer");
@@ -442,7 +445,7 @@ function App() {
 
                     {/* Gmail Button */}
                     <div
-                      className="relative h-7 w-7 transform cursor-pointer transition-all duration-300 hover:brightness-125"
+                      className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
                       onClick={async (e) => {
                         e.stopPropagation();
                         const emailAddress = "shreya.saxena@gmail.com";
@@ -473,7 +476,7 @@ function App() {
 
                     {/* LinkedIn Button */}
                     <div
-                      className="relative h-7 w-7 transform cursor-pointer transition-all duration-300 hover:brightness-125"
+                      className="w-12 h-12 cursor-pointer relative transform transition-all duration-300 hover:brightness-125"
                       onClick={(e) => {
                         e.stopPropagation();
                         window.open(
