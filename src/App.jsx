@@ -84,7 +84,7 @@ function App() {
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}
                 >
-                  <h2 className="mb-10 text-center font-lora text-2xl font-bold text-white">Experience &amp; Internships</h2>
+                  <h2 className="mb-10 text-center font-lora text-xl font-semibold text-white">Experience &amp; Internships</h2>
 
                   {/* Timeline Container */}
                   <div className="relative ml-0 pl-0 pt-8" data-simplebar>
@@ -92,7 +92,7 @@ function App() {
                     {/* AI Engineer - Lawdroid */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">AI Engineer</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">AI Engineer</h3>
                       <p className="text-base text-white/90 mb-2">Lawdroid</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Mar 2026 – Present</p>
                     </div>
@@ -100,7 +100,7 @@ function App() {
                     {/* Research Assistant - UBC Vancouver and Federal University of Technology - Parana */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Research Assistant</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Research Assistant</h3>
                       <p className="text-base text-white/90 mb-2">UBC Vancouver (UBCV) in collaboration with Federal University of Technology - Parana</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Feb 2026 – Present</p>
                     </div>
@@ -108,7 +108,7 @@ function App() {
                     {/* Founding Engineer - Nyxion, Global Impact Assessment */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Founding Engineer</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Founding Engineer</h3>
                       <p className="text-base text-white/90 mb-2">Nyxion, Global Impact Assessment</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Sep 2025 – Jan 2026</p>
                     </div>
@@ -116,7 +116,7 @@ function App() {
                     {/* Undergraduate Research Assistant - UBCO */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Undergraduate Research Assistant</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Undergraduate Research Assistant</h3>
                       <p className="text-base text-white/90 mb-2">UBCO</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Sep 2025 – Apr 2026</p>
                     </div>
@@ -124,7 +124,7 @@ function App() {
                     {/* Software Engineering Intern - Amazon */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Software Engineering Intern</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Software Engineering Intern</h3>
                       <p className="text-base text-white/90 mb-2">Amazon</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Apr 2025 – Aug 2025</p>
                     </div>
@@ -132,7 +132,7 @@ function App() {
                     {/* Software Engineering Intern - Ericsson */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Software Engineering Intern</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Software Engineering Intern</h3>
                       <p className="text-base text-white/90 mb-2">Ericsson</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Sep 2024 – Apr 2025</p>
                     </div>
@@ -140,7 +140,7 @@ function App() {
                     {/* Undergraduate Research Assistant - Rogers Communications */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Undergraduate Research Assistant</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Undergraduate Research Assistant</h3>
                       <p className="text-base text-white/90 mb-2">Rogers Communications, UBC</p>
                       <p className="text-sm text-teal-400/80 font-semibold">May 2024 – Aug 2024</p>
                     </div>
@@ -148,7 +148,7 @@ function App() {
                     {/* President - Artificial Intelligence Club UBC */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">President and Founder</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">President and Founder</h3>
                       <p className="text-base text-white/90 mb-2">Artificial Intelligence Club UBCO</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Sep 2023 – Present</p>
                     </div>
@@ -156,7 +156,7 @@ function App() {
                     {/* Technical Intern - Xebia */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Technical Intern</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Technical Intern</h3>
                       <p className="text-base text-white/90 mb-2">Xebia</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Jun 2022 – Aug 2022</p>
                     </div>
@@ -164,7 +164,7 @@ function App() {
                     {/* Software Engineering Team Lead - UNESCO */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Software Engineering Team Lead</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Software Engineering Team Lead</h3>
                       <p className="text-base text-white/90 mb-2">UNESCO World Engineering Day</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Jan 2022 – Feb 2022</p>
                     </div>
@@ -172,7 +172,7 @@ function App() {
                     {/* Fellow - YLAC */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Fellow</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Fellow</h3>
                       <p className="text-base text-white/90 mb-2">Young Leaders for Active Citizenship (YLAC)</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Oct 2021 – Dec 2021</p>
                     </div>
@@ -180,7 +180,7 @@ function App() {
                     {/* Web Development Intern - Project Able */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Web Development Intern</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Web Development Intern</h3>
                       <p className="text-base text-white/90 mb-2">Project Able</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Aug 2021 – Sep 2021</p>
                     </div>
@@ -188,7 +188,7 @@ function App() {
                     {/* Sub-Editor - The Global Times */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Sub-Editor</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Sub-Editor</h3>
                       <p className="text-base text-white/90 mb-2">The Global Times</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Mar 2020 – Mar 2021</p>
                     </div>
@@ -196,7 +196,7 @@ function App() {
                     {/* Team Lead - Technovation */}
                     <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
                       <div className="timeline-simple-dot"></div>
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Team Lead</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Team Lead</h3>
                       <p className="text-base text-white/90 mb-2">Technovation - Tarang</p>
                       <p className="text-sm text-teal-400/80 font-semibold">Sep 2019 – May 2020</p>
                     </div>
@@ -215,7 +215,7 @@ function App() {
                     height: "100%", // Ensure the div has height
                   }}
                 >
-                  <h2 className="text-center font-lora text-2xl font-bold text-white">SHREYA SAXENA</h2>
+                  <h2 className="text-center font-lora text-xl font-semibold text-white">SHREYA SAXENA</h2>
                 </div>
 
 
@@ -242,11 +242,11 @@ function App() {
                   
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}>
-                  <h2 className="mb-3 text-center font-lora text-2xl font-bold text-white">Education</h2>
+                  <h2 className="mb-3 text-center font-lora text-xl font-semibold text-white">Education</h2>
 
                   <div className="space-y-3">
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4 shadow-xl transition-all duration-300 hover:bg-white/10 hover:shadow-2xl hover:shadow-teal-500/20">
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">University of British Columbia</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">University of British Columbia</h3>
                       <p className="text-sm text-white/85 mb-2">Bachelor's degree, Computer Science (2021 – 2026)</p>
                       <p className="text-xs leading-relaxed text-white/70">
                         Dean’s Honour List | Activities: Artificial Intelligence Club (President & Founder), UBCO Stratoneers Competition Team, Marine Design Competition Team, Piano Club (Managing Director).
@@ -254,7 +254,7 @@ function App() {
                     </div>
 
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4 shadow-xl transition-all duration-300 hover:bg-white/10 hover:shadow-2xl hover:shadow-teal-500/20">
-                      <h3 className="text-lg font-bold font-lora text-teal-300 mb-1">Amity International School</h3>
+                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Amity International School</h3>
                       <p className="text-sm text-white/85 mb-2">Grade 12 (2019 – 2021)</p>
                       <p className="text-xs leading-relaxed text-white/70">
                         Co‑Founder of Tarang | Senior Editorial Board, The Global Times | Member of Technovation 2020 and International Press AISN | School Basketball & Badminton teams.
@@ -279,7 +279,7 @@ function App() {
                     setOverlay({ page: 'research', rect });
                   }}
                 >
-                  <h2 className="text-center font-lora text-2xl font-bold text-white">Research</h2>
+                  <h2 className="text-center font-lora text-xl font-semibold text-white">Research</h2>
                   <div className="absolute bottom-1 left-4 right-4">
                       <p className="text-sm leading-relaxed text-teal-300/85">Applied research and collaborations</p>
                       <div className="mt-1 flex justify-end">
@@ -331,7 +331,7 @@ function App() {
                   setOverlay({ page: 'featured', rect });
                 }}
                 >
-                  <h2 className="text-center font-lora text-2xl font-bold text-white">Awards &amp; Features</h2>
+                  <h2 className="text-center font-lora text-xl font-semibold text-white">Awards &amp; Features</h2>
                   <div className="absolute bottom-1 left-4 right-4">
                       <p className="text-sm leading-relaxed text-teal-300/85">Recognition, articles, and public highlights</p>
                       <div className="mt-1 flex justify-end">
@@ -416,7 +416,7 @@ function App() {
                   }}
                 >
                   <div className="flex h-full flex-col justify-between">
-                    <h2 className="text-center font-lora text-2xl font-bold text-white">Contact Me</h2>
+                    <h2 className="text-center font-lora text-xl font-semibold text-white">Contact Me</h2>
                   </div>
 
 
