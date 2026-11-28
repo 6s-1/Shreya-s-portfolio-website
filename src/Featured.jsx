@@ -84,7 +84,7 @@ const featuredItems = [
     meta: "UBC Okanagan News",
     title: "Debating a Developer, a Pollster and a Professor",
     description:
-      "A profile ahead of the debate on why my generation's choices are deliberate rather than failures, and why the hard problems are still worth treating as solvable.",
+      "Ahead of the debate, why my generation picked mobility over a mortgage on purpose rather than by failure, and why being impatient with hard problems beats being comfortable with unsolved ones.",
     link: "https://news.ok.ubc.ca/2026/09/10/merrifield-saxena-say-their-roots-prove-the-world-is-getting-better/",
     note: "Debate preview",
   },
@@ -92,7 +92,7 @@ const featuredItems = [
     meta: "UBC News",
     title: "AI Innovation Meets Wildfire Research",
     description:
-      "I talk about connecting AI innovation to real-world wildfire research challenges and the work I contributed to.",
+      "How I went from an AI club president to building wildfire risk prediction models on Azure with a team of ten, and what drew a computer science student into environmental research in the first place.",
     link: "https://news.ok.ubc.ca/2025/04/28/how-one-student-connects-ai-innovation-to-wildfire-research/",
     note: "Co-op research highlight",
   },
@@ -100,7 +100,7 @@ const featuredItems = [
     meta: "UBC Magazine",
     title: "Using Technology to Get Ahead of Wildfires",
     description:
-      "A feature on the technology-driven wildfire research I contributed to and why it matters.",
+      "The alumni magazine on the wider effort to predict wildfires before they start, including the IoT and satellite data pipeline our team built to turn environmental readings into live risk forecasts.",
     link: "https://magazine.alumni.ubc.ca/2025/environment-science-technology/using-technology-get-ahead-wildfires#:~:text=STUDENTS%20OF%20WILDFIRE",
     note: "Feature story",
   },
@@ -108,7 +108,7 @@ const featuredItems = [
     meta: "International Fire and Safety Journal",
     title: "Year-Round Wildfire Risk Research in British Columbia",
     description:
-      "A feature on the year-round wildfire risk tracking and fieldwork I helped with at UBC Okanagan.",
+      "An industry journal on why wildfire risk in BC is now a year-round problem rather than a summer one, and how students are put on the fieldwork and software behind tracking it.",
     link: "https://internationalfireandsafetyjournal.com/ubc-okanagan-research-tracks-year-round-wildfire-risk-in-british-columbia/#:~:text=Students%20gain%20experience%20through%20fieldwork%20and%20development",
     note: "Research feature",
   },
@@ -116,7 +116,7 @@ const featuredItems = [
     meta: "Phoenix News",
     title: "Navigating AI at UBCO",
     description:
-      "A campus story about UBCO's AI community and my role in building opportunities for students.",
+      "The student paper on founding UBCO's AI Club, why a campus with no AI community needed one, and how we built it into a place for students to actually get their hands on the technology.",
     link: "https://www.thephoenixnews.ca/posts/navigating-ai-ubcos-artificial-intelligence-club",
     note: "Campus feature",
   },
@@ -124,7 +124,7 @@ const featuredItems = [
     meta: "AI Club",
     title: "Absa Inspire Me Conference 2024",
     description:
-      "Attending the Absa Inspire Me Conference in Nairobi with the Artificial Intelligence Club, where we met Maureen Bandari and heard how she applies AI to skin diagnosis in her business.",
+      "At the conference in Nairobi with the Artificial Intelligence Club, meeting Maureen Bandari and seeing AI applied somewhere I had not expected it: skin diagnosis inside a beauty business.",
     link: "https://www.instagram.com/p/C8qM4DHPWwF/?img_index=1",
     linkLabel: "See the post",
     note: "Conference highlight",
