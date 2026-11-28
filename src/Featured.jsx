@@ -73,6 +73,14 @@ const awardItems = [
 
 const featuredItems = [
   {
+    meta: "UBC Okanagan News",
+    title: "UBC Okanagan Debates: Are We Leaving a Better World for the Next Generation?",
+    description:
+      "At 22, I was the youngest person to participate in UBC Okanagan Debates, arguing the yes side at the Kelowna Community Theatre alongside Troika CEO Renée Merrifield. \"This was never your generation against mine. It is all of us against the problems.\"",
+    link: "https://news.ok.ubc.ca/2026/09/23/are-we-leaving-a-better-world-for-the-next-generation-2/",
+    note: "Public debate",
+  },
+  {
     meta: "UBC News",
     title: "AI Innovation Meets Wildfire Research",
     description:
