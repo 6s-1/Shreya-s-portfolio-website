@@ -2,6 +2,24 @@ import SectionPage from "./SectionPage";
 
 const awardItems = [
   {
+    meta: "HackNation — MIT & Stanford",
+    title: "1st Place",
+    description:
+      "First place for Metis, an AI-powered browser automation assistant for Firefox, built as a sidebar extension that drives pages through natural language.",
+    link: "https://github.com/6s-1/Metis",
+    linkLabel: "View the project",
+    note: "2026",
+  },
+  {
+    meta: "NASA Space Apps Toronto",
+    title: "2nd Runner-up, Local Impact",
+    description:
+      "Awarded for Ember, which joins 26 years of NASA MODIS and VIIRS fire detections into one comparable record for Canada so any fire season can be read against the 25 before it.",
+    link: "https://github.com/6s-1/modis-viirs-fire-harmonisation",
+    linkLabel: "View the project",
+    note: "2026",
+  },
+  {
     meta: "UBC Okanagan",
     title: "Co-op Student of the Year",
     description:

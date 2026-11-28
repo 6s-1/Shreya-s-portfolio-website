@@ -1,4 +1,5 @@
 import React from "react";
+import { Compass, Flame } from "lucide-react";
 import Starfield from "./Starfield";
 
 function Projects() {
@@ -34,7 +35,7 @@ function Projects() {
       </div>
 
       <div
-        className="container mx-auto grid grid-cols-3 grid-rows-8 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
+        className="container mx-auto grid grid-cols-3 grid-rows-10 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
         style={{ gridTemplateColumns: "1fr 1fr 1fr", zIndex: 10 }}
       >
         {/* Section 1 */}
@@ -814,6 +815,181 @@ function Projects() {
           </div>
         </div>
 
+        {/* Section 9 - Metis */}
+        <div
+          className="
+            col-span-3
+            row-start-9
+            rounded-xl
+            p-4
+            flex
+            flex-row
+            items-center
+            justify-start
+             text-white
+            overflow-hidden
+            shadow-lg
+            mx-8
+            font-quantico
+            glass-morphism
+          "
+          style={{
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+          }}
+        >
+          {/* Icon Section */}
+          <div className="relative flex w-24 flex-col items-center md:w-40 lg:w-44">
+            <div
+              className="flex h-24 w-24 items-center justify-center rounded-xl border border-white/10 bg-white/5 md:h-32 md:w-32 lg:h-36 lg:w-36"
+              style={{ filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))" }}
+            >
+              <Compass className="h-12 w-12 text-teal-200 md:h-16 md:w-16" strokeWidth={1.5} />
+            </div>
+
+            <a
+              href="https://github.com/6s-1/Metis"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 flex items-center rounded-lg bg-gray-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-600"
+            >
+              <span className="material-icons mr-2">code</span>
+            </a>
+          </div>
+
+          {/* Text and Details Section */}
+          <div className="ml-4 flex-grow">
+            <div className="mb-2 flex flex-wrap items-center gap-3">
+              <h2 className="font-lora text-2xl font-bold text-teal-200">Metis</h2>
+              <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
+                🏆 1st place — HackNation (MIT &amp; Stanford)
+              </span>
+            </div>
+            <p className="text-sm md:text-base lg:text-lg mb-2">
+              An AI-powered browser automation assistant for Firefox that runs as a
+              sidebar extension, letting you drive and automate the pages you are
+              already on through natural language.
+            </p>
+
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+              <li>Sidebar assistant built on the Manifest V3 extension APIs.</li>
+              <li>Background and content scripts that act on the active tab.</li>
+              <li>Published to Mozilla Add-ons with a companion landing site.</li>
+            </ul>
+            <h3 className="mb-1 flex flex-wrap items-center font-lora text-base font-semibold">
+              Tech Stack:&nbsp;
+              <span className="font-sans text-sm font-normal text-white/80">
+                TypeScript · React · Vite · Rust · WebExtensions (Manifest V3)
+              </span>
+            </h3>
+            <div className="mt-2 flex flex-wrap gap-4 text-sm">
+              <a
+                href="https://metistech.lovable.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-300 underline transition-colors hover:text-teal-200"
+              >
+                Website
+              </a>
+              <a
+                href="https://addons.mozilla.org/en-GB/firefox/addon/metis/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-300 underline transition-colors hover:text-teal-200"
+              >
+                Get the Firefox add-on
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {/* Section 10 - Ember */}
+        <div
+          className="
+            col-span-3
+            row-start-10
+            rounded-xl
+            p-4
+            flex
+            flex-row
+            items-center
+            justify-start
+             text-white
+            overflow-hidden
+            shadow-lg
+            mx-8
+            font-quantico
+            glass-morphism
+          "
+          style={{
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+          }}
+        >
+          {/* Icon Section */}
+          <div className="relative flex w-24 flex-col items-center md:w-40 lg:w-44">
+            <div
+              className="flex h-24 w-24 items-center justify-center rounded-xl border border-white/10 bg-white/5 md:h-32 md:w-32 lg:h-36 lg:w-36"
+              style={{ filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))" }}
+            >
+              <Flame className="h-12 w-12 text-orange-300 md:h-16 md:w-16" strokeWidth={1.5} />
+            </div>
+
+            <a
+              href="https://github.com/6s-1/modis-viirs-fire-harmonisation"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 flex items-center rounded-lg bg-gray-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-600"
+            >
+              <span className="material-icons mr-2">code</span>
+            </a>
+          </div>
+
+          {/* Text and Details Section */}
+          <div className="ml-4 flex-grow">
+            <div className="mb-2 flex flex-wrap items-center gap-3">
+              <h2 className="font-lora text-2xl font-bold text-teal-200">Ember</h2>
+              <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
+                🏆 2nd runner-up, Local Impact — NASA Space Apps Toronto 2026
+              </span>
+            </div>
+            <p className="text-sm md:text-base lg:text-lg mb-2">
+              Ember joins 26 years of NASA MODIS and VIIRS fire detections into one
+              comparable record for Canada, so any season can be read against the 25
+              before it. VIIRS finds 4.31x as many fire cell-days as MODIS, leaving a
+              seam in 2012; Ember converts the whole record to VIIRS-equivalent fire
+              cell-days so the years sit on one scale.
+            </p>
+
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+              <li>Burning activity calendar for any area of Canada, Nov 2000 to today.</li>
+              <li>Cuts yearly error from 8.3% to 5.7% Canada-wide against held-out VIIRS years.</li>
+              <li>Validated against NBAC burned area, showing no step at the 2012 sensor change.</li>
+            </ul>
+            <h3 className="mb-1 flex flex-wrap items-center font-lora text-base font-semibold">
+              Tech Stack:&nbsp;
+              <span className="font-sans text-sm font-normal text-white/80">
+                Python · JavaScript · Cloudflare Workers · NASA FIRMS
+              </span>
+            </h3>
+            <div className="mt-2 flex flex-wrap gap-4 text-sm">
+              <a
+                href="https://6s-1.github.io/modis-viirs-fire-harmonisation/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-300 underline transition-colors hover:text-teal-200"
+              >
+                Live app
+              </a>
+            </div>
+          </div>
+        </div>
 
 
 
