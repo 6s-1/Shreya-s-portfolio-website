@@ -63,5 +63,6 @@
 
 /* Small title text variant for inside-cards (bumped size) */
 .section-title-small {
-  @apply text-2xl font-bold font-lora mb-1 leading-tight;
+  @apply text-2xl font-bold mb-1 leading-tight;
+  font-family: theme('fontFamily.lora');
 }
