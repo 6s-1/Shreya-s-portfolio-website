@@ -839,8 +839,8 @@ function Projects() {
             boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
-          {/* Icon Section */}
-          <div className="relative flex w-32 flex-col items-center md:w-52 lg:w-60">
+          {/* Container for SVG and Code Button */}
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("metis.svg")}
@@ -852,11 +852,26 @@ function Projects() {
               Your browser does not support SVG.
             </object>
 
+            {/* Code Button */}
             <a
               href="https://github.com/6s-1/Metis"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 flex items-center rounded-lg bg-gray-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-600"
+              className="
+        absolute 
+        bottom-4 
+        right-4 
+        bg-gray-700 
+        hover:bg-gray-600 
+        text-white 
+        font-semibold 
+        px-4 
+        py-2 
+        rounded-lg 
+        flex 
+        items-center 
+        text-sm
+      "
             >
               <span className="material-icons mr-2">code</span>
             </a>
@@ -889,7 +904,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "19rem",
+                  width: "14rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -941,8 +956,8 @@ function Projects() {
             boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
-          {/* Icon Section */}
-          <div className="relative flex w-32 flex-col items-center md:w-52 lg:w-60">
+          {/* Container for SVG and Code Button */}
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("ember.svg")}
@@ -954,11 +969,26 @@ function Projects() {
               Your browser does not support SVG.
             </object>
 
+            {/* Code Button */}
             <a
               href="https://github.com/6s-1/modis-viirs-fire-harmonisation"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 flex items-center rounded-lg bg-gray-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-600"
+              className="
+        absolute 
+        bottom-4 
+        right-4 
+        bg-gray-700 
+        hover:bg-gray-600 
+        text-white 
+        font-semibold 
+        px-4 
+        py-2 
+        rounded-lg 
+        flex 
+        items-center 
+        text-sm
+      "
             >
               <span className="material-icons mr-2">code</span>
             </a>
@@ -993,7 +1023,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "16rem",
+                  width: "12rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -1037,8 +1067,8 @@ function Projects() {
             boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
           }}
         >
-          {/* Icon Section */}
-          <div className="relative flex w-32 flex-col items-center md:w-52 lg:w-60">
+          {/* Container for SVG and Code Button */}
+          <div className="relative">
             <object
               type="image/svg+xml"
               data={getAssetPath("bigpicture.svg")}
@@ -1050,11 +1080,26 @@ function Projects() {
               Your browser does not support SVG.
             </object>
 
+            {/* Code Button */}
             <a
               href="https://github.com/6s-1/Big-Picture"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 flex items-center rounded-lg bg-gray-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-600"
+              className="
+        absolute 
+        bottom-4 
+        right-4 
+        bg-gray-700 
+        hover:bg-gray-600 
+        text-white 
+        font-semibold 
+        px-4 
+        py-2 
+        rounded-lg 
+        flex 
+        items-center 
+        text-sm
+      "
             >
               <span className="material-icons mr-2">code</span>
             </a>
@@ -1082,7 +1127,7 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "19rem",
+                  width: "14rem",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
