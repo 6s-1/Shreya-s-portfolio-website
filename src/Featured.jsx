@@ -76,7 +76,7 @@ const featuredItems = [
     meta: "UBC Okanagan News",
     title: "The Youngest Debater at UBC Debates",
     description:
-      "At 22, I argued the yes side at the Kelowna Community Theatre alongside Troika CEO Renée Merrifield, making the case that this is all of us against the problems rather than one generation against another.",
+      "UBC Okanagan Debates asked a live audience whether we are leaving a better world for the next generation. At 22, I argued yes, alongside Troika CEO Renée Merrifield and against a professor and a pollster who argued no.",
     link: "https://news.ok.ubc.ca/2026/09/23/are-we-leaving-a-better-world-for-the-next-generation-2/",
     note: "Public debate",
   },
@@ -84,7 +84,7 @@ const featuredItems = [
     meta: "UBC Okanagan News",
     title: "Debating a Developer, a Pollster and a Professor",
     description:
-      "Ahead of the debate, why my generation picked mobility over a mortgage on purpose rather than by failure, and why being impatient with hard problems beats being comfortable with unsolved ones.",
+      "A profile published before the debate, on why my generation picked mobility over a mortgage on purpose rather than by failure, and why being impatient with hard problems beats being comfortable with unsolved ones.",
     link: "https://news.ok.ubc.ca/2026/09/10/merrifield-saxena-say-their-roots-prove-the-world-is-getting-better/",
     note: "Debate preview",
   },
