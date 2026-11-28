@@ -74,19 +74,19 @@ const awardItems = [
 const featuredItems = [
   {
     meta: "UBC Okanagan News",
-    title: "Making the Case That the World Is Getting Better",
-    description:
-      "A profile ahead of the debate on why my generation's choices are deliberate rather than failures, and why the hard problems are still worth treating as solvable.",
-    link: "https://news.ok.ubc.ca/2026/09/10/merrifield-saxena-say-their-roots-prove-the-world-is-getting-better/",
-    note: "Debate preview",
-  },
-  {
-    meta: "UBC Okanagan News",
     title: "The Youngest Debater at UBC Debates",
     description:
       "At 22, I argued the yes side at the Kelowna Community Theatre alongside Troika CEO Renée Merrifield, making the case that this is all of us against the problems rather than one generation against another.",
     link: "https://news.ok.ubc.ca/2026/09/23/are-we-leaving-a-better-world-for-the-next-generation-2/",
     note: "Public debate",
+  },
+  {
+    meta: "UBC Okanagan News",
+    title: "Debating a Developer, a Pollster and a Professor",
+    description:
+      "A profile ahead of the debate on why my generation's choices are deliberate rather than failures, and why the hard problems are still worth treating as solvable.",
+    link: "https://news.ok.ubc.ca/2026/09/10/merrifield-saxena-say-their-roots-prove-the-world-is-getting-better/",
+    note: "Debate preview",
   },
   {
     meta: "UBC News",
