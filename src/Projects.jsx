@@ -41,7 +41,7 @@ function Projects() {
         <div
           className="
             col-span-3 
-            row-start-3 
+            row-start-7 
             rounded-xl 
             p-4 
             flex 
@@ -122,7 +122,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-4 
+    row-start-3 
     rounded-xl 
     p-4 
     flex 
@@ -295,7 +295,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-6 
+    row-start-8 
     rounded-xl 
     p-4 
     flex 
@@ -381,7 +381,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-7 
+    row-start-9 
     rounded-xl 
     p-4 
     flex 
@@ -462,7 +462,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-8 
+    row-start-6 
     rounded-xl 
     p-4 
     flex 
@@ -541,7 +541,7 @@ function Projects() {
           id="wildfire-research"
           className="
     col-span-3 
-    row-start-9 
+    row-start-10 
     rounded-xl 
     p-4 
     flex 
@@ -577,12 +577,12 @@ function Projects() {
 
             {/* Code Button */}
             <a
-              href="https://app.powerbi.com/view?r=eyJrIjoiMDdjMjY4YTQtMjI1ZC00OGFhLTk1MGItNTMwNGY5YjRmYzQzIiwidCI6IjJiODMyY2E0LWM0ODQtNDE2Yi04NjE0LTVkNWQ3M2IwYjk0MSJ9"
+              href="https://news.ok.ubc.ca/2025/04/28/how-one-student-connects-ai-innovation-to-wildfire-research/"
               target="_blank"
               rel="noopener noreferrer"
               className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons">run</span>
+              <span className="material-icons">story</span>
             </a>
           </div>
 
@@ -627,7 +627,7 @@ function Projects() {
         <div
           className="
             col-span-3 
-            row-start-10 
+            row-start-11 
             rounded-xl 
             p-4 
             flex 
@@ -875,7 +875,7 @@ function Projects() {
         <div
           className="
             col-span-3
-            row-start-11
+            row-start-4
             rounded-xl
             p-4
             flex
