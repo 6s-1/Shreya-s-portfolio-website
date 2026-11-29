@@ -35,9 +35,11 @@ function SectionPage({ eyebrow, title, subtitle, items, groups }) {
           <h1 className="font-lora text-4xl font-bold text-white md:text-5xl lg:text-6xl">
             {title}
           </h1>
-          <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
-            {subtitle}
-          </p>
+          {subtitle && (
+            <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
+              {subtitle}
+            </p>
+          )}
         </div>
 
         {sections.map((section, sectionIndex) => (

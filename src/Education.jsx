@@ -6,7 +6,7 @@ const educationItems = [
     title: "University of British Columbia",
     fullWidth: true,
     points: [
-      "Bachelor's degree, Computer Science with Honours.",
+      "Bachelor's degree, Computer Science.",
       "Dean's Honour List.",
       "President and Founder of the Artificial Intelligence Club.",
       "UBCO Stratoneers Competition Team and Marine Design Competition Team.",
@@ -32,9 +32,8 @@ const educationItems = [
 function Education() {
   return (
     <SectionPage
-      eyebrow="Education"
+      eyebrow="Where I studied"
       title="Education"
-      subtitle="Where I studied, and what I built alongside it."
       items={educationItems}
     />
   );

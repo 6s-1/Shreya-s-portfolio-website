@@ -2,7 +2,7 @@ import SectionPage from "./SectionPage";
 
 const awardItems = [
   {
-    meta: "HackNation — MIT & Stanford",
+    meta: "HackNation, MIT & Stanford",
     title: "1st Place",
     description:
       "First place for Metis, an AI-powered browser automation assistant for Firefox, built as a sidebar extension that drives pages through natural language.",
@@ -134,9 +134,9 @@ const featuredItems = [
 function Featured() {
   return (
     <SectionPage
-      eyebrow="Awards & Features"
+      eyebrow="Recognition"
       title="Awards & Features"
-      subtitle="Recognition I've received alongside the articles, interviews, and public highlights that follow the work shown on the homepage."
+      subtitle="Recognition I've received alongside the articles, interviews, and public highlights."
       groups={[
         { heading: "Awards", items: awardItems },
         { heading: "Features", items: featuredItems },

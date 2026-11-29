@@ -756,7 +756,7 @@ function Projects() {
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Metis</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
-                🏆 1st place — HackNation (MIT &amp; Stanford)
+                🏆 1st place, HackNation (MIT &amp; Stanford)
               </span>
             </div>
             <p className="text-xs md:text-sm lg:text-base mb-2">
@@ -841,7 +841,7 @@ function Projects() {
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Ember</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
-                🏆 2nd runner-up, Local Impact — NASA Space Apps Toronto 2026
+                🏆 2nd runner-up, Local Impact, NASA Space Apps Toronto 2026
               </span>
             </div>
             <p className="text-xs md:text-sm lg:text-base mb-2">
