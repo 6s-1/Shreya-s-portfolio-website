@@ -1,7 +1,13 @@
 import { ArrowRight } from "lucide-react";
 import Starfield from "./Starfield";
 
-function SectionPage({ eyebrow, title, subtitle, items }) {
+function SectionPage({ eyebrow, title, subtitle, items, groups }) {
+  // Normalize to a list of sections. A flat `items` array becomes a single
+  // untitled section, so existing callers (Research, Projects) are unchanged.
+  const sections =
+    groups && groups.length > 0
+      ? groups
+      : [{ heading: null, items: items || [] }];
 
   const getAssetPath = (filename) => {
     const basePath = import.meta.env.DEV ? "/" : "/Shreya-s-portfolio-website/";
@@ -26,16 +32,38 @@ function SectionPage({ eyebrow, title, subtitle, items }) {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:py-14 lg:py-16">
         <div className="mb-8 text-center">
-          <h1 className="font-[Lora] text-4xl font-bold text-white md:text-5xl lg:text-6xl">
+          <h1 className="font-lora text-4xl font-bold text-white md:text-5xl lg:text-6xl">
             {title}
           </h1>
-          <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
-            {subtitle}
-          </p>
+          {subtitle && (
+            <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
+              {subtitle}
+            </p>
+          )}
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-2">
-          {items.map((item, index) => (
+        {sections.map((section, sectionIndex) => (
+          <div
+            key={section.heading || `section-${sectionIndex}`}
+            className={sectionIndex > 0 ? "mt-12" : ""}
+          >
+            {section.heading && (
+              <div className="mb-6 flex items-center gap-4">
+                <h2 className="font-lora text-2xl font-bold text-white md:text-3xl">
+                  {section.heading}
+                </h2>
+                <div className="h-px flex-1 bg-gradient-to-r from-teal-300/40 to-transparent" />
+              </div>
+            )}
+
+            {section.blurb && (
+              <p className="mb-6 max-w-3xl text-sm leading-relaxed text-white/60">
+                {section.blurb}
+              </p>
+            )}
+
+            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-2">
+          {section.items.map((item, index) => (
             <article
               key={`${item.meta}-${index}`}
               className={`glass-morphism relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 text-left text-white shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/10 hover:shadow-[0_8px_32px_0_rgba(16,185,129,0.2)] ${item.fullWidth ? "md:col-span-2 xl:col-span-2" : ""}`}
@@ -65,7 +93,7 @@ function SectionPage({ eyebrow, title, subtitle, items }) {
               </div>
 
               {item.title && (
-                <h2 className="mb-3 font-[Lora] text-2xl font-bold text-teal-200 md:text-3xl">
+                <h2 className="mb-3 font-lora text-2xl font-bold text-teal-200 md:text-3xl">
                   {item.title}
                 </h2>
               )}
@@ -91,7 +119,9 @@ function SectionPage({ eyebrow, title, subtitle, items }) {
               )}
             </article>
           ))}
-        </div>
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   );

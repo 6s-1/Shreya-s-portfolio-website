@@ -25,27 +25,27 @@ function Projects() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 pt-6 pb-2 md:pt-8 md:pb-3 lg:pt-10 lg:pb-4">
-        <div className="mb-3 text-left md:text-center">
-          <h1 className="font-[Lora] text-4xl font-bold text-white md:text-5xl lg:text-6xl">Projects</h1>
-          <p className="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:py-14 lg:py-16">
+        <div className="mb-8 text-center">
+          <h1 className="font-lora text-4xl font-bold text-white md:text-5xl lg:text-6xl">Projects</h1>
+          <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-white/70 md:text-base">
           </p>
         </div>
       </div>
 
       <div
-        className="container mx-auto grid grid-cols-3 grid-rows-8 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
-        style={{ gridTemplateColumns: "1fr 1fr 1fr", zIndex: 10 }}
+        className="container mx-auto grid grid-cols-3 grid-rows-11 gap-y-3 gap-x-4 px-4 pb-4 pt-1 relative"
+        style={{ zIndex: 10 }}
       >
         {/* Section 1 */}
         <div
           className="
             col-span-3 
-            row-start-1 
+            row-start-7 
             rounded-xl 
             p-4 
             flex 
-            flex-row 
+            flex-row
             items-center 
             justify-start 
              text-white 
@@ -67,7 +67,7 @@ function Projects() {
               <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
-              className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -80,43 +80,29 @@ function Projects() {
               href="https://github.com/6s-1/AI-CLUB-CHATBOT-Generator"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-                absolute 
-                bottom-4 
-                right-4 
-                bg-gray-700 
-                hover:bg-gray-600 
-                text-white 
-                font-semibold 
-                px-4 
-                py-2 
-                rounded-lg 
-                flex 
-                items-center
-                text-sm
-              "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Chatbot Generation Guide</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Chatbot Generation Guide</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               A modular AI chatbot built using AIML and Java to enhance student
               learning in artificial intelligence. The project emphasizes
               hands-on experiences, open-source collaboration, and
               accessibility.
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>Interactive AI-driven chatbot for learning enhancement.</li>
               <li>Modular design with customizability and scalability.</li>
               <li>Comprehensive setup guide for easy integration and use.</li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="chatbot_stack.svg"
@@ -136,7 +122,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-2 
+    row-start-3 
     rounded-xl 
     p-4 
     flex 
@@ -162,7 +148,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("pantry_sidekick.svg")}
-                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -176,38 +162,24 @@ function Projects() {
               href="https://github.com/6s-1/Pantry-Sidekick_GIT-Hackathon-2024"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
 
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Pantry Sidekick</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Pantry Sidekick</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               A ML-powered food management app to streamline pantry inventory
               tracking and reduce food waste, created in over 40 hours for the
               Girls in Tech Hackathon 2024.
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>
                 Real-time pantry item recognition using YOLOv8 with CUDA and a
                 custom Roboflow-trained dataset.
@@ -221,7 +193,7 @@ function Projects() {
                 minimize food waste.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="pantry_stack.svg"
@@ -241,11 +213,11 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-3 
+    row-start-5 
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-row
      text-white 
     items-center 
     justify-start 
@@ -266,7 +238,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aid_finder.svg")}
-                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -280,35 +252,21 @@ function Projects() {
               href="https://github.com/6s-1/AID-FINDER"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Aid-Finder</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aid-Finder</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               AidFinder is an Android application designed to assist homeless individuals and those facing food insecurity in locating nearby shelters and food banks, featuring map navigation and a review system for real-time, user-friendly support.
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>Real-time geolocation with GPS APIs.</li>
               <li>Map frameworks for dynamic routing to shelters/food banks.</li>
               <li>
@@ -316,7 +274,7 @@ function Projects() {
               </li>
 
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="aid_stack.svg"
@@ -337,7 +295,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-4 
+    row-start-8 
     rounded-xl 
     p-4 
     flex 
@@ -362,7 +320,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("gandhian.svg")}
-                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -376,34 +334,20 @@ function Projects() {
               href="https://xd.adobe.com/view/5d2d754b-6f35-47aa-6c67-0677db5b3444-2b1c/"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">run</span>
+              <span className="material-icons">run</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">The Gandhian Code</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">The Gandhian Code</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               Created for the Adobe Creative Challenge, celebrating 150 years of Gandhian virtues with a focus on non-violence and its relevance in modern society.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>
                 Built with Adobe XD featuring scroll-based interactions, smooth
                 transitions, and navigable panels.
@@ -417,7 +361,7 @@ function Projects() {
                 for easy navigation and engagement.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="gandhi_stack.svg"
@@ -437,7 +381,7 @@ function Projects() {
         <div
           className="
     col-span-3 
-    row-start-5 
+    row-start-9 
     rounded-xl 
     p-4 
     flex 
@@ -462,7 +406,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aircraft.svg")}
-                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -476,34 +420,20 @@ function Projects() {
               href="https://github.com/6s-1/Century-of-Skies-Analyzing-100-Years-of-Aircraft-Incident-Data-"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Aircraft Analysis</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aircraft Analysis</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               A comprehensive data analysis project analyzing 100 years of aircraft incidents [1920-2020] using Python libraries uncovering trends in aviation safety, fatalities, and factors through interactive visualizations.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>Extracted incident data using BeautifulSoup for web scraping.</li>
               <li>Analyzed trends with pandas and numpy, visualized using matplotlib, seaborn, and plotly.</li>
               <li>
@@ -511,7 +441,7 @@ function Projects() {
                 timing, and operator locations.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="aircraft_stack.svg"
@@ -557,7 +487,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("carbon.svg")}
-                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -571,39 +501,25 @@ function Projects() {
               href="https://github.com/6s-1/Carbon-Emission-Calculator"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Carbon Emission Calculator</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Carbon Emission Calculator</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               A Carbon Emission Calculator website to assess the carbon footprint of laptops by automating battery report data collection, processing CO2 emissions, and providing user-friendly insights.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>Backend in Django with APIs to calculate CO2 emissions from battery report data.</li>
               <li>Automated battery report data collection and processing, storing results in a Postgres database.</li>
               <li>Web interface with Bootstrap for viewing power consumption and tracking emissions.</li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="carbon_stack.svg"
@@ -625,7 +541,7 @@ function Projects() {
           id="wildfire-research"
           className="
     col-span-3 
-    row-start-7 
+    row-start-10 
     rounded-xl 
     p-4 
     flex 
@@ -650,7 +566,7 @@ function Projects() {
               <object
                 type="image/svg+xml"
                 data={getAssetPath("wildfire.svg")}
-                className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -661,37 +577,23 @@ function Projects() {
 
             {/* Code Button */}
             <a
-              href="https://app.powerbi.com/view?r=eyJrIjoiMDdjMjY4YTQtMjI1ZC00OGFhLTk1MGItNTMwNGY5YjRmYzQzIiwidCI6IjJiODMyY2E0LWM0ODQtNDE2Yi04NjE0LTVkNWQ3M2IwYjk0MSJ9"
+              href="https://news.ok.ubc.ca/2025/04/28/how-one-student-connects-ai-innovation-to-wildfire-research/"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-        absolute 
-        bottom-4 
-        right-4 
-        bg-gray-700 
-        hover:bg-gray-600 
-        text-white 
-        font-semibold 
-        px-4 
-        py-2 
-        rounded-lg 
-        flex 
-        items-center 
-        text-sm
-      "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">run</span>
+              <span className="material-icons">story</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">AI-Driven Wildfire Research</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">AI-Driven Wildfire Research</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
               An AI-driven wildfire risk prediction model on Microsoft Azure, utilizing IoT and satellite data for real-time analytics, paired with a user-friendly web interface for live risk data visualization.
             </p>
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
               <li>
                 IoT and satellite remote sensing data utilised via Microsoft Azure for
                 real-time wildfire risk prediction.
@@ -705,7 +607,7 @@ function Projects() {
                 support wildfire management.
               </li>
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="wildfire_stack.svg"
@@ -725,11 +627,11 @@ function Projects() {
         <div
           className="
             col-span-3 
-            row-start-8 
+            row-start-11 
             rounded-xl 
             p-4 
             flex 
-            flex-row 
+            flex-row
             items-center 
             justify-start 
              text-white 
@@ -750,7 +652,7 @@ function Projects() {
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
-              className="w-24 h-24 md:w-40 md:h-40 lg:w-44 lg:h-44 object-cover rounded-xl"
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -763,42 +665,28 @@ function Projects() {
               href="https://github.com/6s-1/Shreya-s-portfolio-website"
               target="_blank"
               rel="noopener noreferrer"
-              className="
-                absolute 
-                bottom-4 
-                right-4 
-                bg-gray-700 
-                hover:bg-gray-600 
-                text-white 
-                font-semibold 
-                px-4 
-                py-2 
-                rounded-lg 
-                flex 
-                items-center
-                text-sm
-              "
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
             >
-              <span className="material-icons mr-2">code</span>
+              <span className="material-icons">code</span>
             </a>
           </div>
 
           {/* Text and Details Section */}
           <div className="ml-4 flex-grow">
-            <h2 className="text-2xl font-bold mb-2">Personal portfolio website</h2>
-            <p className="text-sm md:text-base lg:text-lg mb-2">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Personal portfolio website</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
             A visually engaging and highly responsive personal portfolio website built to effectively highlight my skills, projects, and accomplishments 
             while maintaining a clean and modern aesthetic.  
             </p>
 
-            <h3 className="text-md font-semibold mb-1">Key Features:</h3>
-            <ul className="list-disc list-inside text-sm md:text-base lg:text-lg">
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
             <li>Designed using the Bento Box method for a clean and modular layout.</li>
   <li>Built with custom-built SVG graphics for a unique and engaging design.</li>
   <li>Hosted with GitHub Actions for CI/CD, following an iterative development process.</li>
 
             </ul>
-            <h3 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: "0.25rem", display: "flex", alignItems: "center" }}>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
               Tech Stack:&nbsp;
               <img
                 src="website_stack.svg"
@@ -814,6 +702,254 @@ function Projects() {
           </div>
         </div>
 
+        {/* Section 9 - Metis */}
+        <div
+          className="
+            col-span-3
+            row-start-1
+            rounded-xl
+            p-4
+            flex
+            flex-row
+            items-center
+            justify-start
+             text-white
+            overflow-hidden
+            shadow-lg
+            mx-8
+            font-quantico
+            glass-morphism
+          "
+          style={{
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+          }}
+        >
+          {/* Container for SVG and Code Button */}
+          <div className="relative">
+            <object
+              type="image/svg+xml"
+              data={getAssetPath("metis.svg")}
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              style={{
+                filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
+              }}
+            >
+              Your browser does not support SVG.
+            </object>
+
+            {/* Code Button */}
+            <a
+              href="https://addons.mozilla.org/en-GB/firefox/addon/metis/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
+            >
+              <span className="material-icons">run</span>
+            </a>
+          </div>
+
+          {/* Text and Details Section */}
+          <div className="ml-4 flex-grow">
+            <div className="mb-2 flex flex-wrap items-center gap-3">
+              <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Metis</h2>
+              <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
+                🏆 1st place, HackNation (MIT &amp; Stanford)
+              </span>
+            </div>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
+              An AI-powered browser automation assistant for Firefox that runs as a
+              sidebar extension, letting you drive and automate the pages you are
+              already on through natural language.
+            </p>
+
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
+              <li>Sidebar assistant built on the Manifest V3 extension APIs.</li>
+              <li>Background and content scripts that act on the active tab.</li>
+              <li>Published to Mozilla Add-ons with a companion landing site.</li>
+            </ul>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
+              Tech Stack:&nbsp;
+              <img
+                src="metis_stack.svg"
+                alt="Tech Stack Icon"
+                style={{
+                  filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
+                  width: "11.4rem",
+                  height: "3rem",
+                  marginLeft: "0.25rem",
+                }}
+              />
+            </h3>
+          </div>
+        </div>
+
+        {/* Section 10 - Ember */}
+        <div
+          className="
+            col-span-3
+            row-start-2
+            rounded-xl
+            p-4
+            flex
+            flex-row
+            items-center
+            justify-start
+             text-white
+            overflow-hidden
+            shadow-lg
+            mx-8
+            font-quantico
+            glass-morphism
+          "
+          style={{
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+          }}
+        >
+          {/* Container for SVG and Code Button */}
+          <div className="relative">
+            <object
+              type="image/svg+xml"
+              data={getAssetPath("ember.svg")}
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              style={{
+                filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
+              }}
+            >
+              Your browser does not support SVG.
+            </object>
+
+            {/* Code Button */}
+            <a
+              href="https://6s-1.github.io/modis-viirs-fire-harmonisation/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
+            >
+              <span className="material-icons">run</span>
+            </a>
+          </div>
+
+          {/* Text and Details Section */}
+          <div className="ml-4 flex-grow">
+            <div className="mb-2 flex flex-wrap items-center gap-3">
+              <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Ember</h2>
+              <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
+                🏆 2nd runner-up, Local Impact, NASA Space Apps Toronto 2026
+              </span>
+            </div>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
+              Joins 26 years of NASA MODIS and VIIRS fire detections into one
+              comparable record for Canada, so any fire season can be read against the 25 before it.
+            </p>
+
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
+              <li>Burning activity calendar for all of Canada.</li>
+              <li>Cuts yearly error from 8.3% to 5.7%.</li>
+              <li>Validated against NBAC with no 2012 seam.</li>
+            </ul>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
+              Tech Stack:&nbsp;
+              <img
+                src="ember_stack.svg"
+                alt="Tech Stack Icon"
+                style={{
+                  filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
+                  width: "9.8rem",
+                  height: "3rem",
+                  marginLeft: "0.25rem",
+                }}
+              />
+            </h3>
+          </div>
+        </div>
+
+        {/* Section 11 - Big Picture */}
+        <div
+          className="
+            col-span-3
+            row-start-4
+            rounded-xl
+            p-4
+            flex
+            flex-row
+            items-center
+            justify-start
+             text-white
+            overflow-hidden
+            shadow-lg
+            mx-8
+            font-quantico
+            glass-morphism
+          "
+          style={{
+            backgroundColor: "rgba(255, 255, 255, 0.04)",
+            backdropFilter: "blur(20px) saturate(180%)",
+            WebkitBackdropFilter: "blur(20px) saturate(180%)",
+            boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+          }}
+        >
+          {/* Container for SVG and Code Button */}
+          <div className="relative">
+            <object
+              type="image/svg+xml"
+              data={getAssetPath("bigpicture.svg")}
+              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              style={{
+                filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
+              }}
+            >
+              Your browser does not support SVG.
+            </object>
+
+            {/* Code Button */}
+            <a
+              href="https://github.com/6s-1/Big-Picture"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute bottom-3 right-3 flex items-center justify-center rounded-md bg-gray-700/90 px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-gray-600"
+            >
+              <span className="material-icons">code</span>
+            </a>
+          </div>
+
+          {/* Text and Details Section */}
+          <div className="ml-4 flex-grow">
+            <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Big Picture</h2>
+            <p className="text-xs md:text-sm lg:text-base mb-2">
+              A capstone desktop application that pulls a person&apos;s projects and
+              experience into one place and turns them into tailored job
+              application materials.
+            </p>
+
+            <h3 className="mb-1 font-lora text-base font-semibold">Key Features:</h3>
+            <ul className="list-disc list-inside text-xs md:text-sm lg:text-base">
+              <li>Resume and cover letter generation with LaTeX PDF export.</li>
+              <li>ATS job match scoring and learning recommendations.</li>
+              <li>Project scanning with similarity detection and exclusions.</li>
+            </ul>
+            <h3 className="mb-1 flex items-center font-lora text-base font-semibold">
+              Tech Stack:&nbsp;
+              <img
+                src="bigpicture_stack.svg"
+                alt="Tech Stack Icon"
+                style={{
+                  filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
+                  width: "12.1rem",
+                  height: "3rem",
+                  marginLeft: "0.25rem",
+                }}
+              />
+            </h3>
+          </div>
+        </div>
 
 
 

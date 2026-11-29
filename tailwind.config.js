@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        lora: ['Lora', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
       animation: {
         "scale-bounce": "scale-bounce 0.8s ease-in-out",
         "float": "float 3s ease-in-out infinite",
