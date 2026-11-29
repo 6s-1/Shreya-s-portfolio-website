@@ -11,9 +11,6 @@ import OverlayPanel from './OverlayPanel';
 import BottomNav from './BottomNav';
 import Contact from './Contact';
 import { useState } from 'react';
-import 'simplebar/dist/simplebar.min.css';
-import './timeline_dots.css';
-import './timeline_icons.css';
 
 
 //import './Tile.css';
@@ -79,129 +76,26 @@ function App() {
               <div id="home-grid" className="grid h-full w-full grid-cols-[repeat(10,_1fr)] grid-rows-[repeat(15,_minmax(50px,_auto))] gap-y-5 gap-x-5 p-4 pr-2 pt-14 xl:m-32 lg:m-16 m:m-4 relative" style={{ zIndex: 10 }}>
 
                 {/* Work Experience Section */}
-                <div className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl  p-6 overflow-y-scroll  bounce-on-load transform transition-transform duration-200  text-white glass-morphism" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.04)",
-                  backdropFilter: "blur(20px) saturate(180%)",
-                  WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
-                }}
+                <div
+                  className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl p-4 text-white bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer overflow-hidden glass-morphism relative"
+                  style={{
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                  }}
+                  onClick={() => {
+                    const grid = document.getElementById('home-grid');
+                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
+                    setOverlay({ page: 'experience', rect });
+                  }}
                 >
-                  <h2 className="mb-10 text-center font-lora text-2xl font-semibold text-white">Experience &amp; Internships</h2>
-
-                  {/* Timeline Container */}
-                  <div className="relative ml-0 pl-0 pt-8" data-simplebar>
-
-                    {/* AI Engineer - Lawdroid */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">AI Engineer</h3>
-                      <p className="text-base text-white/90 mb-2">Lawdroid</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Mar 2026 – Present</p>
-                    </div>
-
-                    {/* Research Assistant - UBC Vancouver and Federal University of Technology - Parana */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Research Assistant</h3>
-                      <p className="text-base text-white/90 mb-2">UBC Vancouver (UBCV) in collaboration with Federal University of Technology - Parana</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Feb 2026 – Present</p>
-                    </div>
-
-                    {/* Founding Engineer - Nyxion, Global Impact Assessment */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Founding Engineer</h3>
-                      <p className="text-base text-white/90 mb-2">Nyxion, Global Impact Assessment</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2025 – Jan 2026</p>
-                    </div>
-
-                    {/* Undergraduate Research Assistant - UBCO */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Undergraduate Research Assistant</h3>
-                      <p className="text-base text-white/90 mb-2">UBCO</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2025 – Apr 2026</p>
-                    </div>
-
-                    {/* Software Engineering Intern - Amazon */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Software Engineering Intern</h3>
-                      <p className="text-base text-white/90 mb-2">Amazon</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Apr 2025 – Aug 2025</p>
-                    </div>
-
-                    {/* Software Engineering Intern - Ericsson */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Software Engineering Intern</h3>
-                      <p className="text-base text-white/90 mb-2">Ericsson</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2024 – Apr 2025</p>
-                    </div>
-
-                    {/* Undergraduate Research Assistant - Rogers Communications */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Undergraduate Research Assistant</h3>
-                      <p className="text-base text-white/90 mb-2">Rogers Communications, UBC</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">May 2024 – Aug 2024</p>
-                    </div>
-
-                    {/* President - Artificial Intelligence Club UBC */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">President and Founder</h3>
-                      <p className="text-base text-white/90 mb-2">Artificial Intelligence Club UBCO</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2023 – Present</p>
-                    </div>
-
-                    {/* Technical Intern - Xebia */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Technical Intern</h3>
-                      <p className="text-base text-white/90 mb-2">Xebia</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Jun 2022 – Aug 2022</p>
-                    </div>
-
-                    {/* Software Engineering Team Lead - UNESCO */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Software Engineering Team Lead</h3>
-                      <p className="text-base text-white/90 mb-2">UNESCO World Engineering Day</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Jan 2022 – Feb 2022</p>
-                    </div>
-
-                    {/* Fellow - YLAC */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Fellow</h3>
-                      <p className="text-base text-white/90 mb-2">Young Leaders for Active Citizenship (YLAC)</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Oct 2021 – Dec 2021</p>
-                    </div>
-
-                    {/* Web Development Intern - Project Able */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Web Development Intern</h3>
-                      <p className="text-base text-white/90 mb-2">Project Able</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Aug 2021 – Sep 2021</p>
-                    </div>
-
-                    {/* Sub-Editor - The Global Times */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Sub-Editor</h3>
-                      <p className="text-base text-white/90 mb-2">The Global Times</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Mar 2020 – Mar 2021</p>
-                    </div>
-
-                    {/* Team Lead - Technovation */}
-                    <div className="mb-10 ml-2 bg-white/5 p-5 rounded-xl shadow-xl relative group hover:bg-white/10 hover:scale-[1.02] hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300">
-                      <div className="timeline-simple-dot"></div>
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Team Lead</h3>
-                      <p className="text-base text-white/90 mb-2">Technovation - Tarang</p>
-                      <p className="text-sm text-teal-400/80 font-semibold">Sep 2019 – May 2020</p>
-                    </div>
+                  <h2 className="text-center font-lora text-2xl font-semibold text-white">Experience &amp; Internships</h2>
+                  <div className="absolute bottom-1 left-4 right-4">
+                      <p className="text-left text-sm leading-relaxed text-teal-300/85">Fourteen roles in research, engineering and leadership</p>
+                      <div className="mt-1 flex justify-end">
+                        <span className="text-sm text-teal-300">→</span>
+                      </div>
                   </div>
                 </div>
 
@@ -237,31 +131,26 @@ function App() {
                 </div>
 
                 {/* Education Section */}
-                <div className="col-start-4 col-end-7 row-start-6 row-end-9 rounded-xl p-4 text-white bounce-on-load transform transition-transform duration-200 overflow-y-auto custom-scrollbar glass-morphism" style={{
-                  backgroundColor: "rgba(255, 255, 255, 0.04)",
-                  backdropFilter: "blur(20px) saturate(180%)",
-                  WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                  
-                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
-                }}>
-                  <h2 className="mb-3 text-center font-lora text-2xl font-semibold text-white">Education</h2>
-
-                  <div className="space-y-3">
-                    <div className="rounded-xl border border-white/10 bg-white/5 p-4 shadow-xl transition-all duration-300 hover:bg-white/10 hover:shadow-2xl hover:shadow-teal-500/20">
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">University of British Columbia</h3>
-                      <p className="text-sm text-white/85 mb-2">Bachelor's degree, Computer Science (2021 – 2026)</p>
-                      <p className="text-xs leading-relaxed text-white/70">
-                        Dean’s Honour List | Activities: Artificial Intelligence Club (President & Founder), UBCO Stratoneers Competition Team, Marine Design Competition Team, Piano Club (Managing Director).
-                      </p>
-                    </div>
-
-                    <div className="rounded-xl border border-white/10 bg-white/5 p-4 shadow-xl transition-all duration-300 hover:bg-white/10 hover:shadow-2xl hover:shadow-teal-500/20">
-                      <h3 className="mb-1 font-lora text-base font-semibold text-teal-300">Amity International School</h3>
-                      <p className="text-sm text-white/85 mb-2">Grade 12 (2019 – 2021)</p>
-                      <p className="text-xs leading-relaxed text-white/70">
-                        Co‑Founder of Tarang | Senior Editorial Board, The Global Times | Member of Technovation 2020 and International Press AISN | School Basketball & Badminton teams.
-                      </p>
-                    </div>
+                <div
+                  className="col-start-4 col-end-7 row-start-6 row-end-9 rounded-xl p-4 text-white bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer overflow-hidden glass-morphism relative"
+                  style={{
+                    backgroundColor: "rgba(255, 255, 255, 0.04)",
+                    backdropFilter: "blur(20px) saturate(180%)",
+                    WebkitBackdropFilter: "blur(20px) saturate(180%)",
+                    boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
+                  }}
+                  onClick={() => {
+                    const grid = document.getElementById('home-grid');
+                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
+                    setOverlay({ page: 'education', rect });
+                  }}
+                >
+                  <h2 className="text-center font-lora text-2xl font-semibold text-white">Education</h2>
+                  <div className="absolute bottom-1 left-4 right-4">
+                      <p className="text-left text-sm leading-relaxed text-teal-300/85">UBC Computer Science, 2021 – 2026</p>
+                      <div className="mt-1 flex justify-end">
+                        <span className="text-sm text-teal-300">→</span>
+                      </div>
                   </div>
                 </div>
 
@@ -293,12 +182,11 @@ function App() {
 
                 {/* Project Section */}
                 <div
-                  className="col-start-1 col-end-4 row-start-1 row-end-8 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
+                  className="group/tile col-start-1 col-end-4 row-start-1 row-end-8 rounded-xl p-4 text-white bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer overflow-hidden glass-morphism relative"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
-                    
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
                   onClick={() => {
@@ -310,12 +198,19 @@ function App() {
                   <object
                     type="image/svg+xml"
                     data={getAssetPath("project_button.svg")}
-                    className="w-full h-full object-cover"
+                    className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-500 group-hover/tile:opacity-100"
                     style={{ pointerEvents: "none" }}
                   >
                     Your browser does not support SVG.
                   </object>
 
+                  <h2 className="relative text-center font-lora text-2xl font-semibold text-white transition-opacity duration-500 group-hover/tile:opacity-0">Projects</h2>
+                  <div className="absolute bottom-1 left-4 right-4 transition-opacity duration-500 group-hover/tile:opacity-0">
+                      <p className="text-left text-sm leading-relaxed text-teal-300/85">Eleven things I have designed and built</p>
+                      <div className="mt-1 flex justify-end">
+                        <span className="text-sm text-teal-300">→</span>
+                      </div>
+                  </div>
                 </div>
 
 
@@ -348,7 +243,7 @@ function App() {
                 {/* Resume Section with SVG Button */}
                 <button
                   type="button"
-                  className="col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl flex items-center justify-center bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer relative glass-morphism"
+                  className="group/tile col-start-1 col-end-4 row-start-8 row-end-11 rounded-xl p-4 text-white bounce-on-load transform transition-all duration-300 active:brightness-90 hover:brightness-110 cursor-pointer overflow-hidden relative glass-morphism"
                   style={{
                     backgroundColor: "rgba(255, 255, 255, 0.04)",
                     backdropFilter: "blur(20px) saturate(180%)",
@@ -385,19 +280,18 @@ function App() {
                   <object
                     type="image/svg+xml"
                     data={getAssetPath("resume_button-3.svg")}
-                    className="w-full h-full object-cover"
+                    className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-500 group-hover/tile:opacity-100"
                     style={{ pointerEvents: "none" }}
                   >
                     Your browser does not support SVG.
                   </object>
 
-                  {/* Download Bar */}
-                  <div
-                    id="download-bar"
-                    className="absolute bottom-0 left-0 w-full text-center bg-green-500 text-white py-2 rounded-b-xl"
-                    style={{ display: "none" }}
-                  >
-                    Downloading Shreya Saxena's Resume...
+                  <h2 className="relative text-center font-lora text-2xl font-semibold text-white transition-opacity duration-500 group-hover/tile:opacity-0">Resume</h2>
+                  <div className="absolute bottom-1 left-4 right-4 transition-opacity duration-500 group-hover/tile:opacity-0">
+                      <p className="text-left text-sm leading-relaxed text-teal-300/85">Download PDF</p>
+                      <div className="mt-1 flex justify-end">
+                        <span className="text-sm text-teal-300">↓</span>
+                      </div>
                   </div>
                 </button>
 
@@ -418,10 +312,10 @@ function App() {
                   }}
                 >
                   <div className="flex h-full flex-col justify-between">
-                    <div className="relative flex items-start justify-center">
-                      <h2 className="text-center font-lora text-2xl font-semibold text-white">Contact Me</h2>
-                      <span className="absolute right-0 top-0 text-sm text-teal-300">→</span>
-                    </div>
+                    <h2 className="text-center font-lora text-2xl font-semibold text-white">Contact Me</h2>
+                  </div>
+                  <div className="absolute bottom-1 right-4 flex justify-end">
+                    <span className="text-sm text-teal-300">→</span>
                   </div>
 
 
