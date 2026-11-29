@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <style><![CDATA[
+    #root:hover .b1 { animation: rise 2.2s ease-out infinite; }
+    #root:hover .b2 { animation: rise 2.2s ease-out .18s infinite; }
+    #root:hover .b3 { animation: rise 2.2s ease-out .36s infinite; }
+    #root:hover .b4 { animation: rise 2.2s ease-out .54s infinite; }
+    #root:hover .ring { animation: sweep 2.6s ease-out infinite; }
+    #root:hover .dot { animation: ping 2.2s ease-in-out infinite; }
+    @keyframes rise {
+      0%   { transform: scaleY(.2); }
+      55%  { transform: scaleY(1); }
+      100% { transform: scaleY(1); }
+    }
+    @keyframes sweep {
+      0%   { stroke-dashoffset: 226; }
+      60%  { stroke-dashoffset: 94; }
+      100% { stroke-dashoffset: 94; }
+    }
+    @keyframes ping { 0%,100% { opacity:.4 } 50% { opacity:1 } }
+  ]]></style>
+
+  <g id="root">
+    <rect width="300" height="300" fill="#0c0a1e"/>
+
+    <!-- match score ring -->
+    <g transform="translate(78 78)">
+      <circle r="36" fill="none" stroke="#211d47" stroke-width="12"/>
+      <circle class="ring" r="36" fill="none" stroke="#2dd4bf" stroke-width="12"
+              stroke-linecap="round" stroke-dasharray="226"
+              stroke-dashoffset="94" transform="rotate(-90)"/>
+    </g>
+
+    <!-- ascending profile -->
+    <g>
+      <rect class="b1" x="44"  y="196" width="34" height="48"  rx="8" fill="#4f46e5" style="transform-origin:44px 244px"/>
+      <rect class="b2" x="90"  y="172" width="34" height="72"  rx="8" fill="#6366f1" style="transform-origin:90px 244px"/>
+      <rect class="b3" x="136" y="140" width="34" height="104" rx="8" fill="#818cf8" style="transform-origin:136px 244px"/>
+      <rect class="b4" x="182" y="134" width="34" height="110" rx="8" fill="#2dd4bf" style="transform-origin:182px 244px"/>
+    </g>
+
+    <!-- baseline -->
+    <rect x="44" y="252" width="212" height="5" rx="2.5" fill="#211d47"/>
+
+    <!-- profile marks -->
+    <g class="dot" fill="#5eead4">
+      <circle cx="252" cy="200" r="7"/>
+      <circle cx="252" cy="226" r="7" opacity="0.6"/>
+    </g>
+  </g>
+</svg>
