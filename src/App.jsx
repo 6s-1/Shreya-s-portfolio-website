@@ -3,6 +3,8 @@ import { Routes, Route } from "react-router-dom";
 import Projects from "./Projects";
 import Featured from "./Featured";
 import Research from "./Research";
+import Experience from "./Experience";
+import Education from "./Education";
 import Starfield from "./Starfield";
 import EyeTracker from "./EyeTracker";
 import OverlayPanel from './OverlayPanel';
@@ -507,11 +509,15 @@ function App() {
         <Route path="/projects" element={<Projects />} />
         <Route path="/featured" element={<Featured />} />
         <Route path="/research" element={<Research />} />
+        <Route path="/experience" element={<Experience />} />
+        <Route path="/education" element={<Education />} />
       </Routes>
 
       {/* Overlay panel rendered on top of homepage when a card is clicked */}
       <OverlayPanel open={!!overlay} rect={overlay?.rect} onClose={() => setOverlay(null)}>
         {overlay?.page === 'research' && <Research />}
+        {overlay?.page === 'experience' && <Experience />}
+        {overlay?.page === 'education' && <Education />}
         {overlay?.page === 'featured' && <Featured />}
         {overlay?.page === 'projects' && <Projects />}
         {overlay?.page === 'contact' && <Contact /> }
