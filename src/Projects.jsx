@@ -45,13 +45,13 @@ function Projects() {
             rounded-xl 
             p-4 
             flex 
-            flex-row
+            flex-col lg:flex-row
             items-center 
             justify-start 
              text-white 
             overflow-hidden
             shadow-lg 
-            mx-8
+            mx-0 lg:mx-8
             font-quantico
             glass-morphism
           "
@@ -63,11 +63,11 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
               <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -87,7 +87,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Chatbot Generation Guide</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A modular AI chatbot built using AIML and Java to enhance student
@@ -109,7 +109,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "13rem", // Match the size in the first example
+                  width: "13rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -126,13 +127,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col lg:flex-row 
     items-center
      text-white  
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 lg:mx-8
     glass-morphism
   "
           style={{
@@ -143,12 +144,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("pantry_sidekick.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -170,7 +171,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Pantry Sidekick</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A ML-powered food management app to streamline pantry inventory
@@ -200,7 +201,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "18rem", // Match the size in the first example
+                  width: "18rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -217,13 +219,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row
+    flex-col lg:flex-row
      text-white 
     items-center 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 lg:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -233,12 +235,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aid_finder.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -259,7 +261,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aid-Finder</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               AidFinder is an Android application designed to assist homeless individuals and those facing food insecurity in locating nearby shelters and food banks, featuring map navigation and a review system for real-time, user-friendly support.
@@ -281,7 +283,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "13rem", // Match the size in the first example
+                  width: "13rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -299,13 +302,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col lg:flex-row 
     items-center
      text-white  
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 lg:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -315,12 +318,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("gandhian.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -341,7 +344,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">The Gandhian Code</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               Created for the Adobe Creative Challenge, celebrating 150 years of Gandhian virtues with a focus on non-violence and its relevance in modern society.
@@ -368,7 +371,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "15rem", // Match the size in the first example
+                  width: "15rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -385,13 +389,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col lg:flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 lg:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -401,12 +405,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("aircraft.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -427,7 +431,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Aircraft Analysis</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A comprehensive data analysis project analyzing 100 years of aircraft incidents [1920-2020] using Python libraries uncovering trends in aviation safety, fatalities, and factors through interactive visualizations.
@@ -448,7 +452,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "11rem", // Match the size in the first example
+                  width: "11rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -466,13 +471,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col lg:flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 lg:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -482,12 +487,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("carbon.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -508,7 +513,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Carbon Emission Calculator</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A Carbon Emission Calculator website to assess the carbon footprint of laptops by automating battery report data collection, processing CO2 emissions, and providing user-friendly insights.
@@ -526,7 +531,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "11rem", // Match the size in the first example
+                  width: "11rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -545,13 +551,13 @@ function Projects() {
     rounded-xl 
     p-4 
     flex 
-    flex-row 
+    flex-col lg:flex-row 
     items-center 
      text-white 
     justify-start 
     overflow-hidden
     shadow-lg 
-    mx-8
+    mx-0 lg:mx-8
   "
           style={{
             backgroundColor: "rgba(255, 255, 255, 0.04)",
@@ -561,12 +567,12 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
                 data={getAssetPath("wildfire.svg")}
-                className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+                className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
                 style={{
                   filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
                 }}
@@ -587,7 +593,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">AI-Driven Wildfire Research</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               An AI-driven wildfire risk prediction model on Microsoft Azure, utilizing IoT and satellite data for real-time analytics, paired with a user-friendly web interface for live risk data visualization.
@@ -614,7 +620,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "11rem", // Match the size in the first example
+                  width: "11rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -631,13 +638,13 @@ function Projects() {
             rounded-xl 
             p-4 
             flex 
-            flex-row
+            flex-col lg:flex-row
             items-center 
             justify-start 
              text-white 
             overflow-hidden
             shadow-lg 
-            mx-8
+            mx-0 lg:mx-8
             font-quantico
           "
           style={{
@@ -648,11 +655,11 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -672,7 +679,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Personal portfolio website</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
             A visually engaging and highly responsive personal portfolio website built to effectively highlight my skills, projects, and accomplishments 
@@ -693,7 +700,8 @@ function Projects() {
                 alt="Tech Stack Icon"
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
-                  width: "18rem", // Match the size in the first example
+                  width: "18rem",
+                  maxWidth: "100%",
                   height: "3rem", // Match the size in the first example
                   marginLeft: "0.25rem", // Spacing from the text
                 }}
@@ -710,13 +718,13 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-row
+            flex-col lg:flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-8
+            mx-0 lg:mx-8
             font-quantico
             glass-morphism
           "
@@ -728,11 +736,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("metis.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -752,7 +760,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Metis</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
@@ -779,6 +787,7 @@ function Projects() {
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
                   width: "11.4rem",
+                  maxWidth: "100%",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -795,13 +804,13 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-row
+            flex-col lg:flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-8
+            mx-0 lg:mx-8
             font-quantico
             glass-morphism
           "
@@ -813,11 +822,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("ember.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -837,7 +846,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <div className="mb-2 flex flex-wrap items-center gap-3">
               <h2 className="font-lora text-xl font-bold text-teal-200 md:text-2xl">Ember</h2>
               <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1 text-xs font-semibold text-amber-200">
@@ -863,6 +872,7 @@ function Projects() {
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
                   width: "9.8rem",
+                  maxWidth: "100%",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}
@@ -879,13 +889,13 @@ function Projects() {
             rounded-xl
             p-4
             flex
-            flex-row
+            flex-col lg:flex-row
             items-center
             justify-start
              text-white
             overflow-hidden
             shadow-lg
-            mx-8
+            mx-0 lg:mx-8
             font-quantico
             glass-morphism
           "
@@ -897,11 +907,11 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("bigpicture.svg")}
-              className="w-32 h-32 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
+              className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 object-cover rounded-lg"
               style={{
                 filter: "drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3))",
               }}
@@ -921,7 +931,7 @@ function Projects() {
           </div>
 
           {/* Text and Details Section */}
-          <div className="ml-4 flex-grow">
+          <div className="w-full flex-grow lg:ml-4">
             <h2 className="mb-2 font-lora text-xl font-bold text-teal-200 md:text-2xl">Big Picture</h2>
             <p className="text-xs md:text-sm lg:text-base mb-2">
               A capstone desktop application that pulls a person&apos;s projects and
@@ -943,6 +953,7 @@ function Projects() {
                 style={{
                   filter: "drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.2))",
                   width: "12.1rem",
+                  maxWidth: "100%",
                   height: "3rem",
                   marginLeft: "0.25rem",
                 }}

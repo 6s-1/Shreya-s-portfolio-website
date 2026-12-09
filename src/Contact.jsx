@@ -61,7 +61,7 @@ export default function Contact() {
     "w-full appearance-none px-3 py-2.5 rounded-lg bg-transparent border border-white/20 text-white placeholder:text-white/70 caret-white text-sm focus:outline-none focus:border-white/45 focus:bg-transparent transition-all duration-200";
 
   return (
-    <div className="h-full w-full flex items-center justify-center p-4">
+    <div className="h-full min-h-full w-full flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         {/* Header */}
         <div className="mb-6 text-center">
@@ -108,7 +108,7 @@ export default function Contact() {
             <button
               type="button"
               onClick={handleCopyEmail}
-              className="min-h-24 px-3 py-3 rounded-lg bg-transparent hover:bg-white/10 border border-white/20 flex flex-col items-start justify-between gap-3 group transition-all text-left"
+              className="min-h-24 px-3 py-3 rounded-lg bg-transparent hover:bg-white/10 border border-white/20 flex flex-col items-center justify-between gap-3 group transition-all text-center lg:items-start lg:text-left"
             >
               <div className="w-9 h-9 rounded-md border border-white/15 bg-white/5 flex items-center justify-center shrink-0">
                 <Mail size={16} className="text-white/90 group-hover:text-white" />
@@ -123,7 +123,7 @@ export default function Contact() {
               href="https://github.com/6s-1"
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-24 px-3 py-3 rounded-lg bg-transparent hover:bg-white/10 border border-white/20 flex flex-col items-start justify-between gap-3 group transition-all"
+              className="min-h-24 px-3 py-3 rounded-lg bg-transparent hover:bg-white/10 border border-white/20 flex flex-col items-center justify-between gap-3 group transition-all text-center lg:items-start lg:text-left"
             >
               <div className="w-9 h-9 rounded-md border border-white/15 bg-white/5 flex items-center justify-center shrink-0">
                 <Github size={16} className="text-white/90 group-hover:text-white" />
@@ -138,7 +138,7 @@ export default function Contact() {
               href="https://www.linkedin.com/in/shreya--saxena/"
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-24 px-3 py-3 rounded-lg bg-transparent hover:bg-white/10 border border-white/20 flex flex-col items-start justify-between gap-3 group transition-all"
+              className="min-h-24 px-3 py-3 rounded-lg bg-transparent hover:bg-white/10 border border-white/20 flex flex-col items-center justify-between gap-3 group transition-all text-center lg:items-start lg:text-left"
             >
               <div className="w-9 h-9 rounded-md border border-white/15 bg-white/5 flex items-center justify-center shrink-0">
                 <Linkedin size={16} className="text-white/90 group-hover:text-white" />
