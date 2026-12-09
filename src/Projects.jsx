@@ -63,7 +63,7 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
               <object
               type="image/svg+xml"
               data={getAssetPath("chatbot.svg")}
@@ -144,7 +144,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
@@ -235,7 +235,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
@@ -318,7 +318,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
@@ -405,7 +405,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
@@ -487,7 +487,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
@@ -567,7 +567,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <a href="#" target="_blank" rel="noopener noreferrer">
               <object
                 type="image/svg+xml"
@@ -655,7 +655,7 @@ function Projects() {
           }}
         >
           {/* SVG Section */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("website.svg")}
@@ -736,7 +736,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("metis.svg")}
@@ -822,7 +822,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("ember.svg")}
@@ -907,7 +907,7 @@ function Projects() {
           }}
         >
           {/* Container for SVG and Code Button */}
-          <div className="relative">
+          <div className="relative mb-5 lg:mb-0">
             <object
               type="image/svg+xml"
               data={getAssetPath("bigpicture.svg")}

@@ -75,7 +75,7 @@ function SectionPage({ eyebrow, title, subtitle, items, groups }) {
                   "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
               }}
             >
-              <div className="mb-4 flex items-center justify-between gap-3">
+              <div className="mb-4 flex flex-col items-center gap-3 text-center lg:flex-row lg:items-center lg:justify-between lg:text-left">
                 <p className="text-xs uppercase tracking-[0.35em] text-teal-300/80">
                   {item.meta}
                 </p>
@@ -84,7 +84,7 @@ function SectionPage({ eyebrow, title, subtitle, items, groups }) {
                     href={item.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-white/80 transition-colors duration-200 hover:bg-white/10 hover:text-white"
+                    className="flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-white/80 transition-colors duration-200 hover:bg-white/10 hover:text-white"
                   >
                     {item.linkLabel || "Open"}
                     <ArrowRight size={14} />
