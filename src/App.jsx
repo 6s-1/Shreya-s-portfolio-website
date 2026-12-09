@@ -11,6 +11,10 @@ import Contact from './Contact';
 import Experience from './Experience';
 import Education from './Education';
 import { useState } from 'react';
+import { useIsMobile } from './hooks/useMediaQuery';
+import MobileHome from './mobile/MobileHome';
+import MobileNav from './mobile/MobileNav';
+import MobileSheet from './mobile/MobileSheet';
 import 'simplebar/dist/simplebar.min.css';
 import './timeline_dots.css';
 import './timeline_icons.css';
@@ -20,6 +24,27 @@ import './timeline_icons.css';
 
 
 
+
+const SECTION_TITLES = {
+  research: 'Research',
+  featured: 'Awards & Features',
+  projects: 'Projects',
+  contact: 'Contact',
+  experience: 'Experience & Internships',
+  education: 'Education',
+};
+
+function renderSection(page) {
+  switch (page) {
+    case 'research': return <Research />;
+    case 'featured': return <Featured />;
+    case 'projects': return <Projects />;
+    case 'contact': return <Contact />;
+    case 'experience': return <Experience />;
+    case 'education': return <Education />;
+    default: return null;
+  }
+}
 
 function App() {
   // Helper function to get correct asset path
@@ -46,6 +71,17 @@ function App() {
   }, []);
 
   const [overlay, setOverlay] = useState(null); // { page, rect }
+  const isMobile = useIsMobile();
+
+  // Every desktop tile opens its panel anchored to the homepage grid, so the
+  // rect lookup is shared rather than repeated per tile.
+  const openOverlay = (page) => {
+    const grid = document.getElementById('home-grid');
+    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
+    setOverlay({ page, rect });
+  };
+
+  const closeOverlay = () => setOverlay(null);
 
   // const handleTileHover = (e) => {
   //   const randomColor = `#${Math.floor(Math.random() * 16777215).toString(16)}`; // Random hex color
@@ -66,6 +102,9 @@ function App() {
         <Route
           path="/"
           element={
+            isMobile ? (
+              <MobileHome onOpen={(page) => setOverlay({ page })} />
+            ) : (
             <div id="home-root" className="h-screen w-full flex items-center justify-center relative overflow-hidden">
               {/* SVG Background Layer */}
               <div className="fixed top-0 left-0 w-full h-full" style={{ zIndex: 2, pointerEvents: 'none', opacity: 0.5 }}>
@@ -81,11 +120,7 @@ function App() {
                 {/* Work Experience Section */}
                 <div
                   className="col-start-7 col-end-12 row-start-1 row-end-8 rounded-xl  p-6 overflow-y-scroll  bounce-on-load transform transition-all duration-300 hover:brightness-110 active:brightness-90 cursor-pointer  text-white glass-morphism"
-                  onClick={() => {
-                    const grid = document.getElementById('home-grid');
-                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
-                    setOverlay({ page: 'experience', rect });
-                  }}
+                  onClick={() => openOverlay('experience')}
                   style={{
                   backgroundColor: "rgba(255, 255, 255, 0.04)",
                   backdropFilter: "blur(20px) saturate(180%)",
@@ -245,11 +280,7 @@ function App() {
 
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
-                  onClick={() => {
-                    const grid = document.getElementById('home-grid');
-                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
-                    setOverlay({ page: 'education', rect });
-                  }}
+                  onClick={() => openOverlay('education')}
                 >
                   <h2 className="mb-8 text-center font-lora text-2xl font-bold text-white">Education</h2>
 
@@ -281,11 +312,7 @@ function App() {
                     WebkitBackdropFilter: "blur(20px) saturate(180%)",
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
-                  onClick={() => {
-                    const grid = document.getElementById('home-grid');
-                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
-                    setOverlay({ page: 'research', rect });
-                  }}
+                  onClick={() => openOverlay('research')}
                 >
                   <h2 className="text-center font-lora text-2xl font-semibold text-white">Research</h2>
                   <div className="absolute bottom-1 left-4 right-4">
@@ -307,11 +334,7 @@ function App() {
                     
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
-                  onClick={() => {
-                    const grid = document.getElementById('home-grid');
-                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
-                    setOverlay({ page: 'projects', rect });
-                  }}
+                  onClick={() => openOverlay('projects')}
                 >
                   <object
                     type="image/svg+xml"
@@ -332,11 +355,7 @@ function App() {
                   
                   boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                 }}
-                onClick={() => {
-                  const grid = document.getElementById('home-grid');
-                  const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
-                  setOverlay({ page: 'featured', rect });
-                }}
+                onClick={() => openOverlay('featured')}
                 >
                   <h2 className="whitespace-nowrap text-center font-lora text-2xl font-semibold text-white">Awards</h2>
                   <div className="absolute bottom-1 left-4 right-4">
@@ -414,11 +433,7 @@ function App() {
                     
                     boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 1px 2px 0 rgba(255, 255, 255, 0.1)",
                   }}
-                  onClick={() => {
-                    const grid = document.getElementById('home-grid');
-                    const rect = grid ? grid.getBoundingClientRect() : document.body.getBoundingClientRect();
-                    setOverlay({ page: 'contact', rect });
-                  }}
+                  onClick={() => openOverlay('contact')}
                 >
                   <div className="flex h-full flex-col justify-between">
                     <div className="relative flex items-start justify-center">
@@ -503,6 +518,7 @@ function App() {
                 </div>
               </div>
             </div>
+            )
           }
         />
 
@@ -511,22 +527,37 @@ function App() {
         <Route path="/featured" element={<Featured />} />
         <Route path="/research" element={<Research />} />
       </Routes>
-      {/* Overlay panel rendered on top of homepage when a card is clicked */}
-      <OverlayPanel open={!!overlay} rect={overlay?.rect} onClose={() => setOverlay(null)}>
-        {overlay?.page === 'research' && <Research />}
-        {overlay?.page === 'featured' && <Featured />}
-        {overlay?.page === 'projects' && <Projects />}
-        {overlay?.page === 'contact' && <Contact /> }
-        {overlay?.page === 'experience' && <Experience />}
-        {overlay?.page === 'education' && <Education />}
-      </OverlayPanel>
-      {/* Bottom navigation shown while overlays are active */}
-      {overlay && <BottomNav onSelect={(page) => {
-        if (page === 'home') return setOverlay(null);
-        if (page === 'contact') return setOverlay({ page: 'contact', rect: overlay.rect });
-        // open same-sized panel anchored near center if rect not available
-        setOverlay({ page, rect: overlay.rect || { top: window.innerHeight*0.15, left: window.innerWidth*0.1, width: window.innerWidth*0.8, height: window.innerHeight*0.6 } });
-      }} activePage={overlay?.page} />}
+      {/* Section content: a full-screen sheet on mobile, the grid-anchored
+          panel on desktop. Only one of the two ever mounts. */}
+      {isMobile ? (
+        <MobileSheet
+          open={!!overlay}
+          title={SECTION_TITLES[overlay?.page] || ''}
+          onClose={closeOverlay}
+        >
+          {renderSection(overlay?.page)}
+        </MobileSheet>
+      ) : (
+        <OverlayPanel open={!!overlay} rect={overlay?.rect} onClose={closeOverlay}>
+          {renderSection(overlay?.page)}
+        </OverlayPanel>
+      )}
+
+      {/* Mobile navigation is always available; the desktop pill stays tied to
+          an open overlay, as before. */}
+      {isMobile ? (
+        <MobileNav
+          onSelect={(page) => (page === 'home' ? closeOverlay() : setOverlay({ page }))}
+          activePage={overlay?.page}
+        />
+      ) : (
+        overlay && <BottomNav onSelect={(page) => {
+          if (page === 'home') return setOverlay(null);
+          if (page === 'contact') return setOverlay({ page: 'contact', rect: overlay.rect });
+          // open same-sized panel anchored near center if rect not available
+          setOverlay({ page, rect: overlay.rect || { top: window.innerHeight*0.15, left: window.innerWidth*0.1, width: window.innerWidth*0.8, height: window.innerHeight*0.6 } });
+        }} activePage={overlay?.page} />
+      )}
 
 
 
