@@ -84,3 +84,29 @@
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background-color: rgba(45, 212, 191, 0.5);
 }
+
+/* ---------------------------------------------------------------------------
+ * Mobile layout helpers.
+ * Additive only: used exclusively by the components under src/mobile/, so the
+ * desktop layout cannot be affected by anything below this line.
+ * ------------------------------------------------------------------------- */
+
+/* Clear the notch / status bar and the home indicator on iOS. */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.safe-inset-top {
+  top: env(safe-area-inset-top, 0px);
+}
+
+/* Keep scroll momentum inside the drawer and sheet instead of chaining to the
+ * page behind them. */
+.overscroll-contain-y {
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
