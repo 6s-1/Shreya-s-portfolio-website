@@ -61,7 +61,7 @@ export default function Contact() {
     "w-full appearance-none px-3 py-2.5 rounded-lg bg-transparent border border-white/20 text-white placeholder:text-white/70 caret-white text-sm focus:outline-none focus:border-white/45 focus:bg-transparent transition-all duration-200";
 
   return (
-    <div className="h-full w-full flex items-center justify-center p-4">
+    <div className="h-full min-h-full w-full flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         {/* Header */}
         <div className="mb-6 text-center">
