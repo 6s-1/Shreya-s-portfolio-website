@@ -9,7 +9,7 @@ import { useModalBehavior } from "./useModalBehavior";
  * from the right, over the content. Closes on link tap, backdrop tap or
  * Escape.
  */
-export default function MobileNav({ onSelect, activePage }) {
+export default function MobileNav({ onSelect, activePage, hideTrigger = false }) {
   const [open, setOpen] = useState(false);
   const panelRef = useRef(null);
   const buttonRef = useRef(null);
@@ -29,6 +29,7 @@ export default function MobileNav({ onSelect, activePage }) {
         ref={buttonRef}
         type="button"
         onClick={() => setOpen(true)}
+        hidden={hideTrigger && !open}
         aria-label="Open navigation menu"
         aria-expanded={open}
         aria-controls="mobile-nav-drawer"

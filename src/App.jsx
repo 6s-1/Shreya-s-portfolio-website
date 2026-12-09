@@ -10,7 +10,7 @@ import BottomNav from './BottomNav';
 import Contact from './Contact';
 import Experience from './Experience';
 import Education from './Education';
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { useIsMobile } from './hooks/useMediaQuery';
 import MobileHome from './mobile/MobileHome';
 import MobileNav from './mobile/MobileNav';
@@ -81,7 +81,8 @@ function App() {
     setOverlay({ page, rect });
   };
 
-  const closeOverlay = () => setOverlay(null);
+  // Stable identity: the mobile sheet keys its history effect on this.
+  const closeOverlay = useCallback(() => setOverlay(null), []);
 
   // const handleTileHover = (e) => {
   //   const randomColor = `#${Math.floor(Math.random() * 16777215).toString(16)}`; // Random hex color
@@ -549,6 +550,7 @@ function App() {
         <MobileNav
           onSelect={(page) => (page === 'home' ? closeOverlay() : setOverlay({ page }))}
           activePage={overlay?.page}
+          hideTrigger={!!overlay}
         />
       ) : (
         overlay && <BottomNav onSelect={(page) => {

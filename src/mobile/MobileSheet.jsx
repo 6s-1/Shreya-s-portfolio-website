@@ -17,6 +17,12 @@ export default function MobileSheet({ open, title, onClose, children }) {
 
   useModalBehavior({ open, onClose, panelRef });
 
+  // Held in a ref so the history effect below depends only on `open`. Callers
+  // pass a fresh closure each render, which would otherwise tear the effect
+  // down and re-run it continuously.
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
+
   useEffect(() => {
     if (!open) return undefined;
 
@@ -25,7 +31,7 @@ export default function MobileSheet({ open, title, onClose, children }) {
     const onPopState = () => {
       // The entry is already gone; closing must not pop a second time.
       skipPopRef.current = true;
-      onClose();
+      onCloseRef.current();
     };
 
     window.addEventListener("popstate", onPopState);
@@ -44,7 +50,7 @@ export default function MobileSheet({ open, title, onClose, children }) {
         window.history.back();
       }
     };
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open) return null;
 
